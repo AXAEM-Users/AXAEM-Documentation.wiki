@@ -2,7 +2,7 @@ See [PDF Document](https://archives.utah.gov/community/axaem/files/Digitization-
 
 The Digitization Menu is an option within the Microfilm Menu. Digitization workorders provide a list of instructions for converting an analog format into a digital one. Only some of the records being digitized originate on microfilm.
 
-![Digitization Menu Tab 1](https://archives.utah.gov/community/axaem/files/digitization-menu-tab1.pdf)
+![Digitization Menu Tab 1](https://archives.utah.gov/community/axaem/files/digitization-menu-tab1.jpg)
 
 
 
