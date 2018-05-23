@@ -85,4 +85,83 @@ These fields are describing the needs for a bibliographic record in the 008 fiel
 
 ![MARC 008 Rules](https://archives.utah.gov/community/axaem/files/catalog-marc008rules.jpg)
 
+Click Cancel to return to the previous screen. Click Directory.
+
+![MARC Fields](https://archives.utah.gov/community/axaem/files/catalog-marcfields.jpg)
+
+This screen scrolls through all of the MARC tags that are included for this record. To see further information on a tag, select a row and click Full Text.
+
+![MARC File Text](https://archives.utah.gov/community/axaem/files/catalog-marcfiletext.jpg)
+
+Click Cancel to return to the previous screen. Click another row and then click Subfield Breakdown.
+
+![MARC Subfields](https://archives.utah.gov/community/axaem/files/catalog-marcsubfields.jpg)
+
+Each subfield piece is recorded in its own row. Click The Rest of the Text.
+
+![MARC Subfields](https://archives.utah.gov/community/axaem/files/catalog-marcrestoftext.jpg)
+
+If the field length of the subfield is not long enough to contain the necessary text, type the remainder here. Press Enter to save your changes or click Cancel in the toolbar to return to the previous screen. [Bug report: the old version of this screen is linked to the input process instead of the newer RLN MARCSUBM BROWN.]
+
+Click Indicators on the MARC Directory screen.
+
+![MARC Indicators](https://archives.utah.gov/community/axaem/files/catalog-marcindicators.jpg)
+
+Click Cancel again to return to the Catalog Menu. Click Subject Authority File.
+
+![MARC Subject Authority](https://archives.utah.gov/community/axaem/files/catalog-subjectauthority-link.jpg)
+
+![MARC Subject Authority Table](https://archives.utah.gov/community/axaem/files/catalog-subjectauthority-table.jpg)
+
+These subject terms are used to formulate full access points. Each part of a term is added separately, and then joined together when adding the access point. For example, “Commercial vehicles—Utah” uses two subjects terms to come up with the one access point. These subject terms provide an authority file, and if a term is updated as to spelling or replaced if a newer term is now in favor, all the access points utilizing that term are automatically updated. These subject terms are a subset of the Library of Congress subject terms, and changes to those terms by the Library of Congress must be made manually here. Click a row and choose Go To Subjects.
+
+![MARC Subject Authority](https://archives.utah.gov/community/axaem/files/catalog-subjectauthority.jpg)
+
+Provide the subject title. The cataloging rules are instructions that accompany the term, as noted in the Library of Congress subject headings. If a term can be modified, click Subject Modifiers.
+
+![MARC Subject Modifiers](https://archives.utah.gov/community/axaem/files/catalog-subjectmodifiers.jpg)
+
+Provide the modifier:
+BT = Broader Term
+NT = Narrower Term
+RT = Related Term
+UF = Used For
+US = Use Instead
+
+And then provide the subject term related to the modifier. Click OK to save your changes, or Cancel to return to the Subject Authority File screen.
+
+For each subject term, it may appear in one or more MARC codes. Click MARC Subject Codes.
+
+![MARC Subject Codes](https://archives.utah.gov/community/axaem/files/catalog-subjectmarccodes.jpg)
+
+Provide the MARC code’s numerical value. In the fields underneath that value, the subject term will automatically appear. If the subject term should be preceded by the agency’s geographical location, check the checkbox. Click OK to save your changes, or Cancel to return to the Subject Authority File screen.
+
+Click Series Linked to Subject.
+
+![Series Linked to Subject](https://archives.utah.gov/community/axaem/files/catalog-subjectserieslinked.jpg)
+
+A list of series using this subject is displayed. Choose a row and click OK to drill down to Series Input.
+
+![Series Input](https://archives.utah.gov/community/axaem/files/catalog-series-input.jpg)
+
+Click Cancel to return to the previous screen. Click Cancel again to return to the Subjects Table.
+
+To add a new subject term, click Add New Subject.
+
+![Series Input](https://archives.utah.gov/community/axaem/files/catalog-subjectseriesshaded.jpg)
+
+Type the Subject Title and define the MARC Subject Codes. Click OK to save your changes or Cancel to return to the Subjects Table. Click Cancel again to return to the Catalog Menu.
+
+The Merge Record Series and Display Merged Series options on the menu are discussed in a separate document. Click Links to Indexes.
+
+![Links to Indexes](https://archives.utah.gov/community/axaem/files/catalog-linkstoindexes-link.jpg)
+
+![Links to Indexes](https://archives.utah.gov/community/axaem/files/catalog-linkstoindexes.jpg)
+
+In finding aids, when references are made to other series inventories, indexes, or agency histories, this file stores the base location and the file extension. The programming will automatically insert the series or agency number as needed. Click OK to save your changes, or Cancel to return to the Catalog Menu.
+
+Click Keyword/HTML Control Menu.
+
+![Keyword Control](https://archives.utah.gov/community/axaem/files/catalog-keyword-link.jpg)
+
 
