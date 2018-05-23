@@ -1,0 +1,5 @@
+The State Records Committee is a body that has two primary functions: approve the retention and disposition of record series, and be an appeals board for records requests which have been denied by agencies. The appeals function is an administrative remedy available to the public without having to go to court. Therefore the appeal decisions made by the State Records Committee become a sort of case law for the Committee. The public and attorneys interested in this case law want to search the contents and find relevant decisions quickly. As the number of cases have increased significantly over the years, getting the data into a database, and therefor accessible to the Solr search engine has become increasingly important. To this end, all appeal decisions have been added to AXAEM.
+
+Go to the State Records Committee menu and click Appeals:
+
+![SRC Appeals](https://archives.utah.gov/community/axaem/files/src-appeals-link.pdf)
