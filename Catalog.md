@@ -59,3 +59,30 @@ This process takes the live data from a series, and converts it to a catalog wor
 
 Click Records in the Catalog.
 
+![Records in Catalog Link](https://archives.utah.gov/community/axaem/files/catalog-recordsincatalog-link.jpg)
+
+![Records in Catalog](https://archives.utah.gov/community/axaem/files/catalog-marcrecords.jpg)
+
+This screen provides a view of all the records in the catalog work file, including agency records. Note that the resulting catalog record in relation to an agency appears to treat the agency as if it were a bibliographic record, rather than an authority file. Select a record, then click Leader Record.
+
+![MARC Header](https://archives.utah.gov/community/axaem/files/catalog-marcheader.jpg)
+
+Some of the values here could be adapted for the values needed in an authority record, but other values for additional positions in the leader record would need to be defined.
+
+Current MARC leader records require:
+
+![MARC Leader Rules](https://archives.utah.gov/community/axaem/files/catalog-marcleaderrules.jpg)
+
+Click OK or Cancel to return to the previous screen. Click 001 and 003 Records.
+
+![MARC 001 and 003](https://archives.utah.gov/community/axaem/files/catalog-marc001.jpg)
+
+These fields correspond with the 001, 003, and 005 MARC fields. Click Cancel to return to the previous screen. Click 008 Record.
+
+![MARC 008](https://archives.utah.gov/community/axaem/files/catalog-marc008.jpg)
+
+These fields are describing the needs for a bibliographic record in the 008 field, not an agency authority file. Agencies would instead need:
+
+![MARC 008 Rules](https://archives.utah.gov/community/axaem/files/catalog-marc008rules.jpg)
+
+
