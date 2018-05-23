@@ -1,0 +1,3 @@
+The Training Menu supports the training of records officers in records management and related topics. In Utah, annual certification is required of records officers, for which they must take a test. This module supports the online testing as well as registration for in-person events, various automatic email communications, and integration with Google Calendar and WebEx.
+
+![Training Menu](https://archives.utah.gov/community/axaem/files/training-tab1.jpg)
