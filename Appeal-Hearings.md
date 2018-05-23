@@ -2,4 +2,4 @@ The State Records Committee is a body that has two primary functions: approve th
 
 Go to the State Records Committee menu and click Appeals:
 
-![SRC Appeals](https://archives.utah.gov/community/axaem/files/src-appeals-link.pdf)
+![SRC Appeals](https://archives.utah.gov/community/axaem/files/src-appeals-link.jpg)
