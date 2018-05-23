@@ -9,32 +9,32 @@ SAFE	Inventory of material in the safe
 SERVER	Born-digital (images folder has a shortcut to this content)
 
 Looking Up an Accession Number
-•	Select “Accessions &Inventory Management” from the menu
-•	Select “Accessions Processing”
-•	Select ”Accessions Maintenance” (use for already existing records)
-o	Can sort by accession number
-o	Select the record to learn the location of the materials
-•	If pulling a box, fill out a call sheet
-o	Leave one pink slip per shelf/location
-o	Keep the yellow sheet with the first box pulled from the specified location
-o	The white sheet stays with the hardcopy paper work
+* •	Select “Accessions &Inventory Management” from the menu
+* •	Select “Accessions Processing”
+* •	Select ”Accessions Maintenance” (use for already existing records)
+* * o	Can sort by accession number
+* * o	Select the record to learn the location of the materials
+* •	If pulling a box, fill out a call sheet
+* * o	Leave one pink slip per shelf/location
+* * o	Keep the yellow sheet with the first box pulled from the specified location
+* * o	The white sheet stays with the hardcopy paper work
 
 Adding a New Bibliographic Record (Creating a new collection in AXAEM)
-•	Select “Bibliographic Records” from the main menu
-•	Select “Add New Bibliographic Record (Wizard)”
-•	“Top Level Record” should be checked
-•	“Record Level” dropdown: select “Collection”
-•	“Local ID” will be the collection’s call number (ex: MC.0154)
-•	Select “Next”
-•	“Creator ID”
-o	Is the name of the individual/entity that created the materials in the collection?
-o	If it is a new collection, will most likely need to add a new entity
-	Select “Add a New Entity” box to the right of the screen (ex: person)
-	”Identity ID of Parent Entity:” leave blank and select “Next”
-	“Entity Classification Code:”
-•	PER (person)
-•	ENT (entity)
-•	CUN (Colleges and Universities)
+* •	Select “Bibliographic Records” from the main menu
+* •	Select “Add New Bibliographic Record (Wizard)”
+* •	“Top Level Record” should be checked
+* •	“Record Level” dropdown: select “Collection”
+* •	“Local ID” will be the collection’s call number (ex: MC.0154)
+* •	Select “Next”
+* •	“Creator ID”
+* * o	Is the name of the individual/entity that created the materials in the collection?
+* * o	If it is a new collection, will most likely need to add a new entity
+* * * 	Select “Add a New Entity” box to the right of the screen (ex: person)
+* * * 	”Identity ID of Parent Entity:” leave blank and select “Next”
+* * * 	“Entity Classification Code:”
+* •	PER (person)
+* •	ENT (entity)
+* •	CUN (Colleges and Universities)
 	Select “Next”
 	“Person Full Name”
 •	Last Name, First Name, Middle Initial
