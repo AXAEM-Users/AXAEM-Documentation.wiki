@@ -236,7 +236,154 @@ The form/genre types as used in the current MARC cataloging standard are listed 
 
 Click Leader Record.
 
+![Leader Record](https://archives.utah.gov/community/axaem/files/catalog-leaderrecord-link.jpg)
 
+![Leader Record](https://archives.utah.gov/community/axaem/files/catalog-leaderrecord.jpg)
 
+The leader record of a MARC catalog record is a set number of characters within the beginning of the MARC file that has certain meaning, as defined in http://www.loc.gov/marc/bibliographic/bdleader.html. Select a row and click Value in Fields.
 
+![Leader Record Fields](https://archives.utah.gov/community/axaem/files/catalog-leaderrecordfields.jpg)
+
+Add the values as found in the MARC standard so that they are known within the system and available for data lookup. Click OK to save your changes or Cancel to return to the previous screen. Click Cancel again to return to the Catalog Menu, MARC File tab.
+
+Click MARC Code 008 Breakdown.
+
+![MARC 008](https://archives.utah.gov/community/axaem/files/catalog-marc008-link.jpg)
+
+![MARC 008](https://archives.utah.gov/community/axaem/files/catalog-marc008fields.jpg)
+
+The MARC code 008 has elements located in certain positions of the MARC file. This screen defines what they are. See http://www.loc.gov/marc/bibliographic/bd008.html for more information. Choose a row and click Value in Fields.
+
+![MARC 008 Values](https://archives.utah.gov/community/axaem/files/catalog-marc008fieldvalues.jpg)
+
+Click OK to save your changes or Cancel to return to the previous screen. Click Cancel again to return to the Catalog Menu, MARC File tab.
+
+Click MARC Code Custom Defaults.
+
+![MARC Custom Code](https://archives.utah.gov/community/axaem/files/catalog-marccustomcode-link.jpg)
+
+![MARC Code Uses](https://archives.utah.gov/community/axaem/files/catalog-marccodeuses.jpg)
+
+Provide a MARC code and press Enter to bring up any system defaults that have been established for that code. Defaults available to be set include the indicator values, whether or not indicators should be used, if something should be appended to the MARC code, and whether or not the output should automatically capitalize the first letter of the field. To view subject terms from the Subject Authority File that may be used with this MARC code, press Enter.
+
+![MARC Code Uses](https://archives.utah.gov/community/axaem/files/catalog-marccodeuses2.jpg)
+
+Click Cancel to return to the Catalog Menu, MARC File tab.
+
+Click Valid MARC Codes.
+
+![Valid MARC](https://archives.utah.gov/community/axaem/files/catalog-validmarc-link.jpg)
+
+![Valid MARC](https://archives.utah.gov/community/axaem/files/catalog-validmarc.jpg)
+
+This lists all of the MARC codes available in the standard, with a checkbox indicating whether or not the code is still in use. The indicator and subfield values available for each code are also recorded here. As cataloging standards change and are updated, these field values should also be updated. Click Indicators.
+
+![MARC Indicators](https://archives.utah.gov/community/axaem/files/catalog-marcindicators2.jpg)
+
+You may set defaults for each position. To view values associated with each indicator position, click the associated button.
+
+![MARC Indicators](https://archives.utah.gov/community/axaem/files/catalog-marcindicatorvalues.jpg)
+
+This screen is for the first indicator of the 520 field. Note that the MARC standard has updated these options considerably, so data entry needs to happen for the system to be aware of new options, particularly the difference between a Scope of Content 520 field and an Abstract 520 field:
+
+![MARC 520](https://archives.utah.gov/community/axaem/files/catalog-marc520rules.jpg)
+
+Click Cancel to return to the previous screen. Click Cancel again, and then click Subfields.
+
+![MARC Subfields](https://archives.utah.gov/community/axaem/files/catalog-marcsubfields2.jpg)
+
+Click OK to save your changes or Cancel to return to the previous screen. Click Cancel again to return to the Catalog Menu, MARC File tab.
+
+Click Valid Subfield Names.
+
+![Valid Subfields](https://archives.utah.gov/community/axaem/files/catalog-validsubfield-link.jpg)
+
+![Valid Subfields](https://archives.utah.gov/community/axaem/files/catalog-validsubfieldnames.jpg)
+
+All of the available types of subfields are listed here. To see what MARC codes are associated with them, click MARC Codes.
+
+![Valid Subfields](https://archives.utah.gov/community/axaem/files/catalog-validsubfieldmarccode.jpg)
+
+Click OK to save your changes or Cancel to return to the previous screen. Click Cancel again to return to the Catalog Menu, MARC File tab.
+
+Click MARC File of Holdings for Export.
+
+![Export Holdings](https://archives.utah.gov/community/axaem/files/catalog-exportholdings-link.jpg)
+
+Note that this option could take significant time to complete (at least 20 minutes, and possibly more), as it formats all cataloged records into a MARC file that can be uploaded to any MARC-compliant cataloging system. The exported file is located on the APPX server. To move it to the LAN server, click Move Exported Catalog to LAN.
+
+![Move Export](https://archives.utah.gov/community/axaem/files/catalog-moveexporttoLAN-link.jpg)
+
+![Move Export](https://archives.utah.gov/community/axaem/files/catalog-moveexporttoLAN.jpg)
+
+The file being uploaded to the LAN server is called UTCATALOG.TXT. It can be opened in Notepad or a MARC-file editor such as MARC Report:
+
+In Notepad, a MARC file looks like this:
+
+![Raw MARC Data](https://archives.utah.gov/community/axaem/files/catalog-marcdataraw.jpg)
+
+Click Create MARC File of Individual Series.
+
+![Export Series](https://archives.utah.gov/community/axaem/files/catalog-exportseries-link.jpg)
+
+![Export Series](https://archives.utah.gov/community/axaem/files/catalog-exportseries-query.jpg)
+
+Provide the series number(s) that you want to export, click OK twice to save the choice, then click Exit or End (in the toolbar) to run the export. If you click Cancel, the export will not take place. The exported file will automatically be sent to the LAN server, also named UTCATALOG.TXT and overwrite any other file that might be named the same thing. If you do not want a previous export to be overwritten, give it a new file name.
+
+Click Import MARC File to APPX.
+
+![Import MARC](https://archives.utah.gov/community/axaem/files/catalog-importmarc.jpg)
+
+This option is expecting a file called “marcfile” to exist in the /tmp directory on the APPX server, and then it copies it to /home/appx/data/ARC/RLN/Date/MARCFILE.dat. The beginning string of that path does not exist, so the code is out-of-date, and the process itself is likely obsolete, along with the Move Imported File to Catalog and View Raw Imported MARC File options. [Bug report: fix path as noted in RLN subr COPY MARCFILE.]
+
+![View Raw](https://archives.utah.gov/community/axaem/files/catalog-viewraw-link.jpg)
+
+![View Raw](https://archives.utah.gov/community/axaem/files/catalog-viewraw.jpg)
+
+Click Cancel to return to the Catalog Menu, MARC File tab.
+
+Click the Print tab in the Catalog Menu.
+
+![Catalog Menu Tab 3](https://archives.utah.gov/community/axaem/files/catalog-tab3.jpg)
+
+Click Compare Series Report.
+
+![Compare Series Link](https://archives.utah.gov/community/axaem/files/catalog-compareseries-link.jpg)
+
+![Compare Series Query](https://archives.utah.gov/community/axaem/files/catalog-compareseries-query.jpg)
+
+This report is generally used when deciding to merge one series into another. When this is the case, the first series provided should be the one intended to be kept. The second series is the one to be merged away. When printed, the first series will appear on the left-hand side of the page, and the second will appear on the right. Provide the series number values for both fields, and click OK twice to save your choices. Then click Exit or End (on the toolbar) to run the report.
+
+![Compare Series Report](https://archives.utah.gov/community/axaem/files/catalog-compareseries-report.jpg)
+
+* PDF Report
+* Data includes:
+* * Series number
+* * Series title
+* * Agency number
+* * Agency name
+* * Series dates
+* * Volume appraised
+* * Records analyst assigned to the agency
+* * Person who appraised the records
+* * Who added the series
+* * Who last changed the series
+* * Series arrangement
+* * Date approved by the State Records Committee
+* * Date cataloged
+* * Whether considered scheduled
+* * Primary and secondary classification/designation
+* * Series description
+* * Appraisal
+* * Series relationships
+* * Old box location data
+* * Microfilm accession numbers
+* * Custody history
+* * Variant titles
+* * Number of finding aids the series has
+* * Changes requested to be made to the series over the years
+* * Cataloging notes
+* * Format retention
+
+Click Series List by Subject Report.
 
