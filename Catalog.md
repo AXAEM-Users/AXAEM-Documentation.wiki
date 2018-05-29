@@ -160,8 +160,83 @@ The Merge Record Series and Display Merged Series options on the menu are discus
 
 In finding aids, when references are made to other series inventories, indexes, or agency histories, this file stores the base location and the file extension. The programming will automatically insert the series or agency number as needed. Click OK to save your changes, or Cancel to return to the Catalog Menu.
 
-Click Keyword/HTML Control Menu.
+Click Note Major Category.
 
-![Keyword Control](https://archives.utah.gov/community/axaem/files/catalog-keyword-link.jpg)
+![Note Categories](https://archives.utah.gov/community/axaem/files/catalog-notecategory-link.jpg)
+
+![Note Categories](https://archives.utah.gov/community/axaem/files/catalog-notecategories.jpg)
+
+There are many types of note categories used in different parts of the system. For each category, there are several different note types. Choose a row and click OK to see the note types.
+
+![Note Categories](https://archives.utah.gov/community/axaem/files/catalog-notecategoriestypes.jpg)
+
+To add a new note type, click New in the toolbar. Or click Cancel to return to the Catalog Menu.
+
+Click Note Type Input.
+
+![Note Types](https://archives.utah.gov/community/axaem/files/catalog-notetypes.jpg)
+
+This screen shows all the note types at once, regardless of the note category they are a part of. To associate a note type with a note category, click on a note type and then click OK.
+
+![Note Categories](https://archives.utah.gov/community/axaem/files/catalog-notecategoriestypes2.jpg)
+
+You may add a note category to this list by clicking New. The Note Format field offers these options:
+* Text
+* EAD
+* EAC
+* Plain Text
+
+Depending on the format you choose, that will cause the note text to be formatted a certain way for output. The difference between Text and Plain Text is that if something is plain text, the HTML editor for the note field will be disabled. If you use the Text option, you can add XML to the source code and the note will be formatted correctly for output. The EAD and EAC options should wrap the correct tags around note fields that are of a certain type, provided those note types have been identified in system parameters as linked to certain types of content. The EAD notes will produce chronological lists in HTML, and the EAC notes will produce a bulleted list, also in HTML, for editing in the HTML editor.
+
+Click Cancel to return to the Catalog Menu.
+
+Click Research Guides Input.
+
+![Research Guides](https://archives.utah.gov/community/axaem/files/catalog-researchguides-link.jpg)
+
+![Research Guides](https://archives.utah.gov/community/axaem/files/catalog-researchguides.jpg)
+
+For each research guide that has been created, list them here, including the file name as it appears on the website. These research guides are linked to series inventories through the Finding Aids process within Series Input. Click OK to save your changes, or Cancel to return to the Catalog Menu.
+
+Click Catalog Volume Count (several minutes).
+
+![Catalog Volume](https://archives.utah.gov/community/axaem/files/catalog-volumecount-link.jpg)
+
+This option runs a process that looks at all series, then looks in Format Management to see if there is any retention for film or fiche, and if so, is it to come to the Archives. If the film is, then the actual master film is counted. Boxes in Versatile are also counted, provided they have a disposition of Custody and the disposition date has been met. This process takes a few minutes to run.
+
+![Catalog Volume](https://archives.utah.gov/community/axaem/files/catalog-volumecount.jpg)
+
+[Bug report: it’s not counting film because the BEG AT/END AT statements are using BIBLGRPC KEY instead of BIBLGRPC RECORD ID when reading MIC PROCFILM.]
+
+Click Exit to return to the Catalog Menu. Click Finding Aid Volume Count (a few minutes).
+
+![Finding Aid Volume](https://archives.utah.gov/community/axaem/files/catalog-findingaidvolume-link.jpg)
+
+This report is similar to the Catalog Volume Count above, but it first checks to see if the series has a series inventory finding aid before it counts the containers associated with it. [Bug report: BIB subr FINDAIDS VOLUME COUNT uses BIBLGRPC KEY instead of BIBLGRPC RECORD ID when reading MIC PROCFILM and BIB FINDAIDS.]
+
+![Finding Aid Volume](https://archives.utah.gov/community/axaem/files/catalog-findingaidvolume.jpg)
+
+Click the MARC File tab in the Catalog Menu.
+
+![Catalog Menu MARC](https://archives.utah.gov/community/axaem/files/catalog-tab2.jpg)
+
+Click Archives ID Code.
+
+![Archives ID](https://archives.utah.gov/community/axaem/files/catalog-archivesidcode.jpg)
+
+These codes are used to uniquely identify an institution to cataloging systems shared among institutions. The ID used in MARC Code to identify the Utah State Archives is UTSV, while the ID used by the Library of Congress is U-Ar. These codes preface record id numbers, such as the series number, to provide a unique identifier for the catalog entry. Click OK to save your changes or Cancel to return to the Catalog Menu, MARC File tab.
+
+Click Form/Genre Types.
+
+![Form Genre](https://archives.utah.gov/community/axaem/files/catalog-formgenre-link.jpg)
+
+![Form Genre](https://archives.utah.gov/community/axaem/files/catalog-formgenre.jpg)
+
+The form/genre types as used in the current MARC cataloging standard are listed here for use when adding access points to a series related to form or genre. To keep this list up-to-date, reference changes at [www.loc.gov/marc](http://www.loc.gov/marc) and Library of Congress Subject Headings. Click OK to save your changes, or Cancel to return to the Catalog Menu, MARC File tab.
+
+Click Leader Record.
+
+
+
 
 
