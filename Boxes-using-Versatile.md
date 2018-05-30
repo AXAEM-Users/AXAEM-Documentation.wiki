@@ -12,11 +12,11 @@ The metadata here reflects what is currently held in Versatile for this box, as 
 
 Click the Boxes by Series option:
 
-![Boxes by Series](https://archives.utah.gov/community/axaem/files/boxes-boxbyseries-link.jpg)
+![Boxes by Series](https://archives.utah.gov/community/axaem/files/boxes-boxesbyseries-link.jpg)
 
 Provide a series number in the field given, then click OK or hit Enter to bring up a scrolling list:
 
-![Boxes by Series](https://archives.utah.gov/community/axaem/files/boxes-boxbyseries.jpg)
+![Boxes by Series](https://archives.utah.gov/community/axaem/files/boxes-boxesbyseries.jpg)
 
 To view the detail about an individual box record, click the View Detail button.
 
