@@ -387,3 +387,80 @@ This report is generally used when deciding to merge one series into another. Wh
 
 Click Series List by Subject Report.
 
+![Series List Link](https://archives.utah.gov/community/axaem/files/catalog-serieslist-link.jpg)
+
+* Text report
+* Query asks for:
+* * Subject term range
+* No sort
+* Data includes
+* * Subject term
+* * Subject key
+* * Series number
+* * Series title
+
+![Series List](https://archives.utah.gov/community/axaem/files/catalog-serieslist-report.jpg)
+
+Click Series Merged Report.
+
+![Series Merged](https://archives.utah.gov/community/axaem/files/catalog-seriesmerged-link.jpg)
+
+* Text report
+* Query asks for:
+* * Date merged range
+* * Agency number of series merged
+* Sort by:
+* * Date merged
+* * Series number merged
+* Data includes:
+* * Series number merged
+* * Series title
+* * Agency number
+* * Date merged
+* * Series number merged into
+
+![Series Merged](https://archives.utah.gov/community/axaem/files/catalog-seriesmerged.jpg)
+
+Click Subject List Report.
+
+![Subject List](https://archives.utah.gov/community/axaem/files/catalog-subjectlist-link.jpg)
+
+* Text report
+* Query asks for:
+* * Subject term range
+* No sort
+* Data includes:
+* * Subject term
+* * Subject key
+* * Subject qualifiers
+
+![Subject List](https://archives.utah.gov/community/axaem/files/catalog-subjectlist-report.jpg)
+
+Click Browsing Subjects Report.
+
+![Browsing Subjects Report](https://archives.utah.gov/community/axaem/files/catalog-browsingsubjects-link-print.jpg)
+
+* PDF report
+* Query asks for subject term
+* Sort by subject term
+* Data includes:
+* * Broader browsing subject term
+* * Subject term key
+* * Narrower browsing subject term
+
+![Browsing Subjects Report](https://archives.utah.gov/community/axaem/files/catalog-browsingsubjects-report.jpg)
+
+Click on Browsing Subjects Tied to Series (Table).
+
+![Browsing Subjects Table](https://archives.utah.gov/community/axaem/files/catalog-browsingsubjectstable-link.jpg)
+
+![Browsing Subjects Table](https://archives.utah.gov/community/axaem/files/catalog-browsingsubjectstable.jpg)
+
+This table includes both broader and narrower subject terms. Data includes:
+* Series number (aka bibliographic record id)
+* Series title
+* Agency short name
+* Narrow (specific) subject term
+* Broad (general) subject term
+
+Double-click a row and you will be taken to Series Input. Click Cancel to return to the Catalog Menu, Print tab.
