@@ -50,7 +50,7 @@ Click Cancel to return to the scrolling view, and Cancel again to return to the 
 
 Click the Files by Series option and bring up a series:
 
-![Files by Series](https://archives.utah.gov/community/axaem/files/boxes-filebyseries.jpg)
+![Files by Series](https://archives.utah.gov/community/axaem/files/boxes-filesbyseries.jpg)
 
 To print the film located in the public area, click the associated button. The query asks for the record series ID, and the file room is pre-set:
 
