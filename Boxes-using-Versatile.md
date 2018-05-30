@@ -2,6 +2,3 @@ The Utah State Archives uses a product called Versatile by Zasio to manage its R
 
 ![Boxes Menu](https://archives.utah.gov/community/axaem/files/boxes-tab1.jpg)
 
-If using the AXAEM box inventory module, the menu looks like this:
-
-![Accessioning Menu](https://archives.utah.gov/community/axaem/files/boxes-BMS-tab1.jpg)
