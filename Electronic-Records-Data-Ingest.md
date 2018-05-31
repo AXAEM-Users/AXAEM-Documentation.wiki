@@ -35,18 +35,18 @@ In the Pre-Ingest Processing section of this screen, indicate whether the files 
 In the Metadata Extraction Options, you can choose which tools to run to be able to grab technical metadata about the files automatically, and place the results into fields in the Object Group, Electronic Record, and File files. Each tool has different strengths, and more may be added as they become available.
 
 The FITS  metadata extractor (see http://projects.iq.harvard.edu/fits/fits-xml for full documentation), runs a variety of tools and concatenates the results into a single XML output. The tools it runs are:
-•	ADL Tool
-•	Apache Tika
-•	Droid
-•	ExifTool
-•	Ffident
-•	File utility
-•	Jhove (original version)
-•	MediaInfo
-•	National Library of New Zealand Metadata Extractor
-•	OIS Audio Information
-•	OIS File Information
-•	OIS XML Information
+* ADL Tool
+* Apache Tika
+* Droid
+* ExifTool
+* Ffident
+* File utility
+* Jhove (original version)
+* MediaInfo
+* National Library of New Zealand Metadata Extractor
+* OIS Audio Information
+* OIS File Information
+* OIS XML Information
 
 Several data elements from the FITS output have been mapped to fields in AXAEM, but it’s possible that more could be mapped if needed. Explore the original XML output from a variety of file formats to determine which data should be imported and where it should be stored in AXAEM.
 
