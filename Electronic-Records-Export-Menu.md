@@ -16,7 +16,7 @@ Once in, another screen comes up:
 
 Click Allow and it will produce a temporary authorization code:
 
-![SIP Export Gmail](https://archives.utah.gov/community/axaem/files/electronic-export-gmail4-.jpg)
+![SIP Export Gmail](https://archives.utah.gov/community/axaem/files/electronic-export-gmail4.jpg)
 
 Copy and paste this code value back into the field provided in AXAEM:
 
