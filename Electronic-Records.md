@@ -141,7 +141,7 @@ To run a metadata extraction utility outside of the ingest process, which might 
 
 Choose which metadata extractor you want, and then choose a map definition so that the system knows how to handle the resulting XML data that comes from the tools. A Map Definition is a set of instructions that maps an XML tree field to a specific field in AXAEM. Several maps have already been set up for common XML files, and more could be set up to import other XML-based data and apply it to metadata fields. For certain tools, the system will auto-choose a map definition because it knows which mappings go with those tools. If a metadata file already exists for the object group, and the system simply needs to pull the data out and populate the database fields, then the last three options on the list are pertinent. Note that the Dublin Core option reflects a type of output produced by CONTENTdm, and the map definition is expecting only that exact data structure, not something that is similar or related.
 
-![SIP Run Extract Utility](https://archives.utah.gov/community/axaem/files/electronic-sip-runextractutility.jpg)
+![SIP Run Extract Utility](https://archives.utah.gov/community/axaem/files/electronic-sip-runextractionutility.jpg)
 
 Click OK to run the metadata tool. [Bug note: running Droid on above subgroup produced a .pdf with no data]. A .pdf file will tell you the results of the extraction, then bring up a screen with further detail:
 
