@@ -114,7 +114,185 @@ Cancel until you return to the Ingest Batches screen. You can view the above lis
 
 Click Cancel to return to the Data Ingest menu. Select the Upload Metadata and Import from XML option:
 
+![AIP Upload Metadata](https://archives.utah.gov/community/axaem/files/ingest-aip-uploadmetadata-link.jpg)
 
+This feature was designed to create electronic record metadata without actually associating it with a physical file that has been ingested. Or rather, a physical file could be attached later as a representation of the electronic record.
 
+![AIP Upload Metadata](https://archives.utah.gov/community/axaem/files/ingest-aip-uploadmetadata.jpg)
 
+The export-metadata.xml file looks like this:
+<?xml version="1.0"?>
+<!DOCTYPE rdf:RDF SYSTEM "http://purl.org/dc/schemas/dcmes-xml-20000714.dtd">
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <rdf:Description about="">
+    <dc:title>Doris Duke Oral History Interview (A0001 #398, Side 1)</dc:title>
+    <dc:creator>Interview conducted by American West Center. Digitized in 2006 as part of NEH grant</dc:creator>
+    <dc:subject></dc:subject>
+    <dc:description>Native American Oral History interview with Albert L. Lyman. Interviewed and recorded by Gary Shumway in Blanding, Utah as part of the Doris  Duke Oral History Project.</dc:description>
+    <dc:publisher>J. Willard Marriott Library, University of Utah</dc:publisher>
+    <dc:contributor></dc:contributor>
+    <dc:date>7/31/1968</dc:date>
+    <dc:type></dc:type>
+    <dc:format>aiff</dc:format>
+    <dc:identifier>A0001_398_01.aif</dc:identifier>
+    <dc:source>reel-to-reel audio tape</dc:source>
+    <dc:language>eng</dc:language>
+    <dc:relation>
+</dc:relation>
+    <dc:coverage>
+</dc:coverage>
+    <dc:rights></dc:rights>
+  </rdf:Description>
+    <rdf:Description about="">
+    <dc:title>Al Brain Collection (A0354 #79)</dc:title>
+    <dc:creator>Brain, Al</dc:creator>
+    <dc:subject></dc:subject>
+    <dc:description>News film footage of fire at Saltair in Novembr of 1970.</dc:description>
+    <dc:publisher>J. Willard Marriott Library, University of Utah</dc:publisher>
+    <dc:contributor></dc:contributor>
+    <dc:date>1970</dc:date>
+    <dc:type></dc:type>
+    <dc:format>mov</dc:format>
+    <dc:identifier>A0354_79_Saltair.mov</dc:identifier>
+    <dc:source>16mm; black and white; silent</dc:source>
+    <dc:language>eng</dc:language>
+    <dc:relation>
+</dc:relation>
+    <dc:coverage>
+</dc:coverage>
+    <dc:rights></dc:rights>
+  </rdf:Description>
+    <rdf:Description about="">
+    <dc:title>Western Soundscape Archive (AmericanBittern)</dc:title>
+    <dc:creator>Colver, Kevin J.</dc:creator>
+    <dc:subject></dc:subject>
+    <dc:description>Recording of American Bittern </dc:description>
+    <dc:publisher>Western Soundscape Archive, University of Utah</dc:publisher>
+    <dc:contributor></dc:contributor>
+    <dc:date>2006</dc:date>
+    <dc:type></dc:type>
+    <dc:format>wave</dc:format>
+    <dc:identifier>AmericanBittern.wav</dc:identifier>
+    <dc:source>digital audio</dc:source>
+    <dc:language>eng</dc:language>
+    <dc:relation>
+</dc:relation>
+    <dc:coverage>
+</dc:coverage>
+    <dc:rights></dc:rights>
+  </rdf:Description>
+    <rdf:Description about="">
+    <dc:title>Lennox and Catherine Tierney Collection (P0479 #56)</dc:title>
+    <dc:creator>Tierney, Lennox</dc:creator>
+    <dc:subject></dc:subject>
+    <dc:description>Photo with caption: Tea pickers, Japan</dc:description>
+    <dc:publisher>J. Willard Marriott Library, University of Utah</dc:publisher>
+    <dc:contributor></dc:contributor>
+    <dc:date>2010</dc:date>
+    <dc:type></dc:type>
+    <dc:format>tiff</dc:format>
+    <dc:identifier>customs_056.tif</dc:identifier>
+    <dc:source>color photo slide</dc:source>
+    <dc:language>eng</dc:language>
+    <dc:relation>
+</dc:relation>
+    <dc:coverage>
+</dc:coverage>
+    <dc:rights></dc:rights>
+  </rdf:Description>
+      <rdf:Description about="">
+    <dc:title>Doris Duke Oral History Transcripts (Conner Chapoose Interview)</dc:title>
+    <dc:creator>Boyden, John</dc:creator>
+    <dc:subject></dc:subject>
+    <dc:description>Native American Oral History interview of Connor Chapoose. Interviewed and recorded by John Boyden in Salt Lake City, Utah.</dc:description>
+    <dc:publisher>J. Willard Marriott Library, University of Utah</dc:publisher>
+    <dc:contributor></dc:contributor>
+    <dc:date>1960</dc:date>
+    <dc:type></dc:type>
+    <dc:format>pdf</dc:format>
+    <dc:identifier>Interview2.pdf</dc:identifier>
+    <dc:source>text</dc:source>
+    <dc:language>eng</dc:language>
+    <dc:relation>
+</dc:relation>
+    <dc:coverage>
+</dc:coverage>
+    <dc:rights></dc:rights>
+  </rdf:Description>
+</rdf:RDF>
+
+[Bug report: running the above process produced an overflow error]
+
+The metadata file did upload, however, but only for the first instance of metadata contained in the XML file:
+
+![AIP Upload Metadata](https://archives.utah.gov/community/axaem/files/ingest-aip-uploadmetadata-report.jpg)
+
+And metadata fields were populated:
+
+![AIP Upload Metadata](https://archives.utah.gov/community/axaem/files/ingest-aip-uploadmetadata-metadata.jpg)
+
+[Bug report: drilling down through Representations and Files, there is file metadata but instead of linking to File record 101942, it went to 101940 instead, which is unrelated:]
+
+It appears that the metadata file upload process still needs a fair amount of debugging to work properly.
+
+Click Cancel to return to the Data Ingest menu. Then click Create BagIt Bag on Desktop:
+
+![AIP Create Bag](https://archives.utah.gov/community/axaem/files/ingest-aip-bagit-link.jpg)
+
+BagIt is a utility created by the Library of Congress (see https://github.com/LibraryOfCongress). The utility must be installed on the user’s desktop for the link on the AXAEM menu to run. It requires a version of the BagIt-Java library that is compatible with use of the command line, such as version 4. Newer versions of BagIt or graphical-based versions such as Bagger are not directly supported through this interface. The reason this interface was created was because when the BagIt specification was first released, it was only a command-line interface, making it harder for users to interact with. Now that graphical tools are available, the BagIt options on this menu are likely obsolete, although the instructions to run the tool (sent to the desktop from AXAEM) could be updated to support newer command-line interfaces, such as the Python option.
+
+To run the utility, click on the Create BagIt Bag on Desktop option.
+
+![AIP Create Bag](https://archives.utah.gov/community/axaem/files/ingest-aip-bagit.jpg)
+
+Specify where on the desktop the BagIt bag.bat file is located, then find the folders you want to bag, then identify where the new bag will be placed, and the name of the bag (ending with _Bag). Click OK to run the process.
+
+When it has completed, the results will show on screen:
+
+![AIP Create Bag](https://archives.utah.gov/community/axaem/files/ingest-aip-bagit2.jpg)
+
+Click Cancel to return to the Data Ingest menu. Then click Verify BagIt Bag on Desktop:
+
+![AIP Verify Bag](https://archives.utah.gov/community/axaem/files/ingest-aip-verify-link.jpg)
+
+This process is similar to creating a bag, except it validates an existing bag.
+
+![AIP Verify Bag](https://archives.utah.gov/community/axaem/files/ingest-aip-verify.jpg)
+
+![AIP Verify Bag](https://archives.utah.gov/community/axaem/files/ingest-aip-verify2.jpg)
+
+If a BagIt bag fails validation, this message will appear:
+
+![AIP Verify Bag](https://archives.utah.gov/community/axaem/files/ingest-aip-verify3.jpg)
+
+Click Cancel to return to the Data Ingest menu.
+
+Click on the Checksum Validation option:
+
+![AIP Checksum Validation](https://archives.utah.gov/community/axaem/files/ingest-aip-checksumaudit-link.jpg)
+
+This process keeps track of the last time a full validation was run on ingested files. It follows a parameter setting (currently 90 days) that identifies files that have not had their checksum checked since before that time unit, and then runs the checksum for the files. At the end of the checksum process, a report is generated that lets the user know which files, if any, have failed their checksum audit. If a file does fail, then another copy of the file should be found and a checksum run on it to see if it is clean or corrupted. Compare checksum values as originally recorded in the database during the ingest process. If a clean copy is available, that file should replace the old one on the server, and any other copy that might also be corrupted. To find a clean copy, you may have to investigate the original SIP, or additional copies of the AIP. Note that server backup copies have likely just backed up the corrupted version of the file, so they are less likely to be helpful when trying to maintain fixity.
+
+![AIP Checksum Validation](https://archives.utah.gov/community/axaem/files/ingest-aip-checksumaudit-query.jpg)
+
+![AIP Checksum Validation](https://archives.utah.gov/community/axaem/files/ingest-aip-checksumaudit-query2.jpg)
+
+![AIP Checksum Validation](https://archives.utah.gov/community/axaem/files/ingest-aip-checksumaudit-report.jpg)
+
+Click the Continue button to exit back to the menu.
+
+Click the Reset Publish Flags on Electronic Objects.
+
+![AIP Publish Flags](https://archives.utah.gov/community/axaem/files/ingest-aip-resetflags-link.jpg)
+
+This option is used when a series is ready to be published online and the access copies made available to web searchers. It will batch update a set of records so that the Publish flag is set. If Publish is not set, then the Solr search engine will not index the metadata or make the file available for downloading.
+
+![AIP Publish Flags](https://archives.utah.gov/community/axaem/files/ingest-aip-resetflags.jpg)
+
+When run, a report will pop up explaining the action just taken:
+
+![AIP Publish Flags](https://archives.utah.gov/community/axaem/files/ingest-aip-resetflags-report.jpg)
+
+Click Continue to return to the Menu.
 
