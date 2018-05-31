@@ -58,3 +58,63 @@ The MediaInfo (see https://en.wikipedia.org/wiki/MediaInfo), FFMpeg (see https:/
 If metadata is available as exported from CONTENTdm for the records, that metadata file can also be uploaded.
 As the ingest process is running, it will show you what step you are on:
 
+![Data Ingest Upload](https://archives.utah.gov/community/axaem/files/ingest-aip-upload.jpg)
+
+After the ingest, a PDF report will be generated giving you a list of all files imported and what was done with them. If anything failed the virus check, it will be noted in red. The same goes for any BagIt bag that failed validation. 
+
+![Data Ingest Upload](https://archives.utah.gov/community/axaem/files/ingest-aip-ingestreport.jpg)
+
+Note that the ingest screen as seen from the AIP menu is different from that of the SIP:
+
+![AIP Metadata Extraction](https://archives.utah.gov/community/axaem/files/ingest-aip-metadata2.jpg)
+
+In this case, the system recognized the existence of a .zip file and asked about what should happen to that .zip file:
+
+![AIP Metadata Extraction](https://archives.utah.gov/community/axaem/files/ingest-aip-metadata3.jpg)
+
+It also asks about the creation of access copies, and whether this ingest is serving as a different copy type:
+
+![AIP Metadata Extraction](https://archives.utah.gov/community/axaem/files/ingest-aip-metadata4.jpg)
+
+If an access copy (DIP) is to be generated, and it requires a migration to another format type, then the Create Duplicate Access Copy checkbox should be checked as well as the Apply Standard Migration checkbox. [Bug report: the system should be able to run a migration of an AIP ingest based upon format migration rules without it creating an access copy. The feature should be adjusted to support that.] [Bug report: The Create Thumbnail Image checkbox does not appear to do anything, although it can be created manually at the file level if needed. Maybe certain options need to be set before it will run? There is code that creates the thumbnail that references this checkbox.]
+
+Click Cancel to return to the Data Ingest menu. Select Server File and Folder Ingest:
+
+![AIP Server Ingest](https://archives.utah.gov/community/axaem/files/ingest-aip-serverfile-link.jpg)
+
+If files are to be uploaded to the AXAEM server prior to the ingest process being run, then they should be uploaded to the /mnt/archstg1/upload folder, and ingested from there.
+
+![AIP Server Identify](https://archives.utah.gov/community/axaem/files/ingest-aip-server-identify.jpg)
+
+Click OK to continue:
+
+![AIP Server Select](https://archives.utah.gov/community/axaem/files/ingest-aip-select.jpg)
+
+Again, click OK, and continue on through the ingest screens as normal. Click Continue after the PDF report comes up to exit back to the menu. Note that ingesting files on the server side does not delete them from the Upload folder. That should be done manually after verification of a successful ingest.
+ 
+From the Data Ingest menu, select the View/Process Batches option:
+
+![AIP Batches](https://archives.utah.gov/community/axaem/files/ingest-aip-batches-link.jpg)
+
+![AIP Batches Table](https://archives.utah.gov/community/axaem/files/ingest-aip-batches-table.jpg)
+
+This list identifies everything that has been ingested, and by whom, including the number of files uploaded and the metadata extraction tools used. Select a row to access more detail.
+
+![AIP Batches Table](https://archives.utah.gov/community/axaem/files/ingest-aip-batches-table2.jpg)
+
+If you choose the Delete Batch option, all of the electronic records ingested as part of the batch will be deleted and the metadata records removed. The View Batch Detail option provides a summary of the choices made during ingest, as well as the resulting server location:
+
+![AIP Batch Detail](https://archives.utah.gov/community/axaem/files/ingest-aip-batches-detail.jpg)
+
+Click on the Files button to see the associated file information, and where their metadata is now located in the database:
+
+![AIP Batch Files](https://archives.utah.gov/community/axaem/files/ingest-aip-batches-files.jpg)
+
+Cancel until you return to the Ingest Batches screen. You can view the above list of files by clicking on the Contained Files button on the Ingest Batches screen. If you choose to, you may run FITS or JHOVE2 on the batches after they have been ingested by selecting the buttons available on that screen as well. It might take a few minutes with a message of “Accessing Server” to get the tool to run, depending on how many files are attached to the batch.
+
+Click Cancel to return to the Data Ingest menu. Select the Upload Metadata and Import from XML option:
+
+
+
+
+
