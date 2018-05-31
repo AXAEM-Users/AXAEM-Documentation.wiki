@@ -121,7 +121,7 @@ This feature was designed to create electronic record metadata without actually 
 ![AIP Upload Metadata](https://archives.utah.gov/community/axaem/files/ingest-aip-uploadmetadata.jpg)
 
 The export-metadata.xml file looks like this:
-
+`<pre>
 <?xml version="1.0"?>
 <!DOCTYPE rdf:RDF SYSTEM "http://purl.org/dc/schemas/dcmes-xml-20000714.dtd">
 <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
@@ -222,6 +222,7 @@ The export-metadata.xml file looks like this:
     <dc:rights></dc:rights>
   </rdf:Description>
 </rdf:RDF>
+</pre>`
 
 [Bug report: running the above process produced an overflow error]
 
