@@ -60,9 +60,9 @@ An individual policy is any single action. This could include running Droid vers
 
 Click on Preservation Policy Groups from the Submission Packages Menu:
 
-![SIP Preservation Policy Groups](https://archives.utah.gov/community/axaem/files/electronic-sip-preservationpolicgroups-link.jpg)
+![SIP Preservation Policy Groups](https://archives.utah.gov/community/axaem/files/electronic-sip-preservationpolicygroups-link.jpg)
 
-![SIP Preservation Policy Groups](https://archives.utah.gov/community/axaem/files/electronic-sip-preservationpolicgroups.jpg)
+![SIP Preservation Policy Groups](https://archives.utah.gov/community/axaem/files/electronic-sip-preservationpolicygroups.jpg)
 
 A Preservation Policy Group can link together multiple individual action policies together, then the group can be linked to the electronic record at the object group or file level (see option in Notes tab of an Object Group record or File record). An example of a group of policies might include:
 * Ran a virus check using Symantec version X on forensic workstation
