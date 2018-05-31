@@ -12,7 +12,7 @@ Click on the Desktop File and Folder Ingest option:
 
 You can choose whether the ingest is for a single file or multiple files. Then indicate where the files are located from the desktop’s point of view.
 
-![Data Ingest Source](https://archives.utah.gov/community/axaem/files/ingest-aip-identifysourse.jpg)
+![Data Ingest Source](https://archives.utah.gov/community/axaem/files/ingest-aip-identifysource.jpg)
 
 The Pre-select checkbox is for convenience in choosing all associated files, however you can change your mind about what is selected during the next step:
 
