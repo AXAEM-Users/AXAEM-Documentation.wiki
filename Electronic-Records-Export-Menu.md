@@ -28,4 +28,21 @@ Then click Retrieve Token, which will copy a token value from Gmail for use with
 
 From here, the contents can be downloaded or viewed. Here’s a view of one specific folder:
 
+![SIP Export Gmail](https://archives.utah.gov/community/axaem/files/electronic-export-gmail-7.jpg)
+
+To view header detail belonging to the email, select an email from the list and then click Header Detail:
+
+![SIP Export Gmail](https://archives.utah.gov/community/axaem/files/electronic-export-gmail-8.jpg)
+
+To view the message text, click Message Text Preview:
+
+![SIP Export Gmail](https://archives.utah.gov/community/axaem/files/electronic-export-gmail-9.jpg)
+
+Exit back to the previous screen. To view the email in full, click View Email, which will download the .eml file and sent it to an email viewer. The viewer will be installed on the desktop unless it is already there. The viewer does not have the ability to send an email, only to look at it, so it is safer to use than full-featured email viewers. The viewer also makes it easy to access attachments to the email.
+
+![SIP Export Gmail](https://archives.utah.gov/community/axaem/files/electronic-export-gmail-10.jpg)
+
+Exit out of the viewer, then exit back to this screen and click Download:
+
+![SIP Export Gmail](https://archives.utah.gov/community/axaem/files/electronic-export-gmail-11.jpg)
 
