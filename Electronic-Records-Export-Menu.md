@@ -46,3 +46,19 @@ Exit out of the viewer, then exit back to this screen and click Download:
 
 ![SIP Export Gmail](https://archives.utah.gov/community/axaem/files/electronic-export-gmail-11.jpg)
 
+![SIP Export Gmail](https://archives.utah.gov/community/axaem/files/electronic-export-gmail-12.jpg)
+
+Select one or more labels by clicking within the left pane, and then clicking the Select button to move it to the right pane. Be sure to indicate the destination folder on the desktop that the files will be sent to. Clicking OK on this screen will begin the download. The email will be exported as .eml files to the location you chose. The folder directory at that location will reflect the domain name, account name, and thereunder the label name associated with an email. If an email is associated with more than one label, it will be downloaded more than once and placed in its directory structure for that label.
+
+Choose Cancel to exit back to the previous screen. Since your session is connected to the email account, an email can be sent from within the AXAEM interface using that account. Click on the Send Email option:
+
+![SIP Export Gmail](https://archives.utah.gov/community/axaem/files/electronic-export-gmail-13.jpg)
+
+To cancel out of this screen click the red X Cancel button on the toolbar.
+
+Click Cancel to return to the Export Menu.
+
+Click Export Metadata to CSV under the Object Groups Option:
+
+
+
