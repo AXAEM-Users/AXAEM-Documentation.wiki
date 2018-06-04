@@ -30,8 +30,8 @@ With these forms on hand, document a request by following the steps below:
 <li>2) Place boxes (or folders, within a single box) on hold shelf until the patron’s arrival. When not in use by the patron or staff, materials should remain here until the request has been completed.
 3) Begin a reference tracking form for the patron, listing what materials have been used. As noted above, keep the white request slips and any other notes with this document. Update throughout the process as needed.
 4) Enter patron information in Axaem, including the patron registration form (if necessary) and request information. Update throughout process as needed. Reference requests can be recorded in Axaem once the entire transaction is complete as long as they are being documented on paper throughout the process.
-</ul>
-`
+</ul>`
+
 ### Incoming Web Requests
 
 Ideally, when a question sent through the website and received by Axaem, an email is sent to the DUMCArchives address (dumc.archives@mc.duke.edu). There are some known technical issues with this process. The Archives Librarian should check the incoming web requests in the Patron Research module once every morning and once every afternoon to ensure that all requests are answered in a timely fashion.
