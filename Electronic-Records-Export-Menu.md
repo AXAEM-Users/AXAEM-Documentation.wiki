@@ -60,5 +60,50 @@ Click Cancel to return to the Export Menu.
 
 Click Export Metadata to CSV under the Object Groups Option:
 
+![SIP Export Gmail](https://archives.utah.gov/community/axaem/files/electronic-export-gmail-14.jpg)
+
+![SIP Export Gmail](https://archives.utah.gov/community/axaem/files/electronic-export-objectgroups.jpg)
+
+Select where the .csv file will be sent to, and then indicate which fields should be exited. If an export is done frequently with specific settings, those settings can be stored as a template and then loaded to this screen. Click OK to run the export.
+
+In the Query screen, indicate the limits of which object groups are desired:
+
+![SIP Export Gmail](https://archives.utah.gov/community/axaem/files/electronic-export-objectgroups-query.jpg)
+
+Once selected, click OK to run the export. The .csv file will pop up on the Desktop in Excel, where the information may be edited. Maintain the same formatting and column/row order so the import process can run smoothly.
+
+![SIP Export Gmail](https://archives.utah.gov/community/axaem/files/electronic-export-objectgroups-report.jpg)
+
+Save your changes but keep the file type as .csv. Exit Excel and return to the Export menu.
+
+Click on the Edit Templates for Exporting option:
+
+![SIP Export Gmail](https://archives.utah.gov/community/axaem/files/electronic-export-objectgroups-template.jpg)
+
+Add a pattern that you want to save:
+
+![SIP Export Gmail](https://archives.utah.gov/community/axaem/files/electronic-export-objectgroups-template2.jpg)
+
+Click OK to save or Cancel to return to the menu.
+
+Click Print Object Group Directory Tree option from the menu:
+
+![SIP Export Gmail](https://archives.utah.gov/community/axaem/files/electronic-export-objectgroups-tree.jpg)
+
+The resulting report will show their hierarchical structure of object groups that have been ingested, so you can see at a glance how they are related to each other:
+
+![SIP Export Gmail](https://archives.utah.gov/community/axaem/files/electronic-export-objectgroups-tree-report.jpg)
+
+Exit out of the PDF report and back to the menu. Select Import Metadata from CSV:
+
+![SIP Export Gmail](https://archives.utah.gov/community/axaem/files/electronic-export-objectgroups-import.jpg)
+
+To import metadata, select the CSV file you just edited in Excel, and upload it. The metadata values will be changed on the fields indicated for those object groups:
+
+![SIP Export Gmail](https://archives.utah.gov/community/axaem/files/electronic-export-objectgroups-import2.jpg)
+
+After the update has run, you will automatically be returned to the menu. To see if the changes took place properly, navigate to the Edit tab on the menu and find the object groups that should have changed.
+
+Other items on the Export menu work similarly to the Object Groups one, but pertain to Electronic Records or Files, respectively.
 
 
