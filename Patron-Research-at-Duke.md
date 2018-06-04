@@ -94,7 +94,8 @@ Action Section
 * -Fill out time spent. It should always in minutes.
 * -Fill out the number of questions asked
 * -Summary: note actions taken to fulfill requests and provide more context than what quantitative measures might show (for example- 3 of the scans sent were previously digitized PDFs whereas 2 were newly scanned; etc.)
-* Charges Section
+
+Charges Section
 * -Fill out “Billable Units”— number of pages sent (including previously digitized & newly digitized); scans vs. copies; delete the price that auto-populates
 
 Additional note: It is important to track your scans here as well as under the “Digital Scan for Patron” request action because when the DUMC Specific “Reference Statistics Report” is run, it pulls this data from the “Research for Patron” action. If you only record information under “Digital Scan for Patron”, the report will not accurately reflect how many scans/copies are made each month.
