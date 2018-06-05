@@ -1,9 +1,9 @@
 ![Duke Icon](https://archives.utah.gov/community/axaem/files/duke-icon.jpg)
 
-<p align="center"><strong>Duke University Medical Center Archives</strong></p>
-<p align="center"><strong>AXAEM Electronic Records Module User&rsquo;s  Manual</strong><br />
+<p><strong>Duke University Medical Center Archives</strong></p>
+<p><strong>AXAEM Electronic Records Module User&rsquo;s  Manual</strong><br />
   May 2017</p>
-<p align="center">By  Alexandra Dowrey and Lucy Waldrop</p>
+<p>By  Alexandra Dowrey and Lucy Waldrop</p>
 <p>(Portions  of this manual are heavily borrowed from Utah  State Archives&rsquo; Documentation on AXAEM&rsquo;s Electronic Records Module and SAA&rsquo;s <em>Trends in Archives Practice</em> Modules.<a href="#_ftn1" name="_ftnref1" title="" id="_ftnref1"> </a>)</p>
 <h1><strong>Section 1. Electronic  Records Workflow</strong></h1>
 <h2><strong>1.1 Creating the  Accession Record</strong></h2>
