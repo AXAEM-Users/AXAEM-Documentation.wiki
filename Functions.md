@@ -276,9 +276,9 @@ This list connects the Note Types in the Notes module of AXAEM with the specific
 
 Click Classification Maintenance:
 
-![Function Classifications ](https://archives.utah.gov/community/axaem/files/functions-classifications-link.jpg)
+![Function Classifications ](https://archives.utah.gov/community/axaem/files/functions-classification-link.jpg)
 
-![Function Classifications ](https://archives.utah.gov/community/axaem/files/functions-classifications.jpg)
+![Function Classifications ](https://archives.utah.gov/community/axaem/files/functions-classification.jpg)
 
 If there are functional taxonomies in existence that you would like to reference within a Function Description, the taxonomy term can be added here as a Classification. [Bug note: the data contained here does not appear to be referenced anywhere within the Function record on screen, however there is a FUNCTION CLASSIFICATION field where such data could be stored.]
 
@@ -294,19 +294,19 @@ Click the Function List by Name option.
 
 This is a PDF report. The query asks for function name or local ID:
 
-![Function List ](https://archives.utah.gov/community/axaem/files/functions-functionlistbyname-query.jpg)
+![Function List ](https://archives.utah.gov/community/axaem/files/functions-print-functionlistbyname-query.jpg)
 
-![Function List ](https://archives.utah.gov/community/axaem/files/functions-functionlistbyname-report.jpg)
+![Function List ](https://archives.utah.gov/community/axaem/files/functions-print-functionlistbyname-report.jpg)
 
 Click Continue to return to the Print tab of the Function Menu.
 
 Click Function List by Hierarchy:
 
-![Function List ](https://archives.utah.gov/community/axaem/files/functions-functionlistbyhierarchy-link.jpg)
+![Function List ](https://archives.utah.gov/community/axaem/files/functions-print-functionlistbyhierarchy-link.jpg)
 
 This is a PDF report.
 
-![Function List ](https://archives.utah.gov/community/axaem/files/functions-functionlistbyhierarchy-report.jpg)
+![Function List ](https://archives.utah.gov/community/axaem/files/functions-print-functionlistbyhierarchy-report.jpg)
 
 Click Continue to return to the Print tab of the Function Menu.
 
