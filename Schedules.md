@@ -1,4 +1,4 @@
-Retention schedules in AXAEM can be tightly associated with bibliographic records, using Series Input for data entry, or they can be more general, applicable to all record creators or just specific entities. The Schedules module provides a space for versioning schedule changes, as well as combining or splitting schedules, and discontinuing those no longer in use. In addition, it automates the approval process, and any associated workflows.
+Retention schedules in AXAEM can be tightly linked with bibliographic records, using Series Input for data entry, or they can be more general, applicable to all record creators or just specific entities. The Schedules module provides a space for versioning schedule changes, as well as combining or splitting schedules, and discontinuing those no longer in use. In addition, it automates the approval process, and any associated workflows.
 
 ![Schedules Menu](https://archives.utah.gov/community/axaem/files/schedules-tab1.jpg)
 
@@ -14,19 +14,61 @@ Each version of each item is listed separately. The amendment number identifies 
 
 ![Amend Item](https://archives.utah.gov/community/axaem/files/schedules-amenditem.jpg)
 
-Click Amend Item. To amend an item, discontinue, or consolidate it with another item, an amendment must be created first.
+Click Amend Item. To change data, discontinue an item, or consolidate it with another item, an amendment must be created first.
 
 ![Amend Item](https://archives.utah.gov/community/axaem/files/schedules-amenditem-detail.jpg)
 
-Edit any details that need to be changed. While an item is in Draft status, everything is editable. The item or amendment may also be deleted while in draft status. Click OK to go back to the previous screen, and notice which other buttons have now become enabled.
+Edit any details that need to be changed. While an item is in Draft status, everything is editable. A new item or amendment may also be deleted while in draft status. By default, this screen is in Inquire Mode. Click Edit to make changes to the item title, effective dates (which impact an item's Active state after being finalized), and identifiers. Click Save to save your changes. 
+
+![Edit Item](https://archives.utah.gov/community/axaem/files/schedules-individualitem-edit.jpg)
+
+Return to the Detail screen and click Item Description, and then Edit to be in Change Mode.
+
+![Edit Description](https://archives.utah.gov/community/axaem/files/schedules-individualitem-description.jpg)
+
+Make changes to the description, or copy text from another location and click OK to save your changes.
+
+Click the Retention & Disp button to edit the retention, and click Edit to be in Change Mode.
+
+![Retention](https://archives.utah.gov/community/axaem/files/schedules-individualitem-retention.jpg)
+
+The retention elements are divided into two sections for situations when you need to express "Retain for 7 years, or 3 years after case is closed." Most times, only the first retention section is used. In the Retention dropdown field, note the options available:
+
+![Retention](https://archives.utah.gov/community/axaem/files/schedules-individualitem-retdropdown.jpg)
+
+Retention statements will not publish correctly unless the appropriate choice is made here. If a conditional statement should display, choose "time plus event." If only time units should display, choose "time unit." Then indicate the actual time units and events. The Event field will not be enabled unless the retention field indicates one should exist. Event is also a data-lookup field, so that statements are standardized.
+
+Click the dropdown field for Disposition:
+
+![Disposition](https://archives.utah.gov/community/axaem/files/schedules-individualitem-disposition.jpg)
+
+The options here include "destroy", "transfer to Archives", or "may transfer". The "may transfer" option refers to conditions where the record is permanent, but the creating entity may choose to keep and preserve them, or transfer the records (or a specific media format) to the Archives for those services. Click OK to save your changes.
+
+Several different types of notes can be added to the item, and work similarly to editing an item's description. Click Record Tags.
+
+![Record Tags](https://archives.utah.gov/community/axaem/files/schedules-individualitem-recordtags.jpg)
+
+Click Add.
+
+![Record Tags](https://archives.utah.gov/community/axaem/files/schedules-individualitem-addtags.jpg)
+
+Pick a tag from the data lookup list. An authority file of these terms exists to support efficient filtering and avoid synonyms. Click the magnifying glass to the right of the Tag field to access the list. Save your changes, then click Cancel to return to the Detail screen.
+
+![Record Tags](https://archives.utah.gov/community/axaem/files/schedules-individualitem-recordtags-list.jpg)
+
+Click Indexing Terms, and then click New to add a new term. Indexing terms are free-form and could be submitted by external users through a web form. They may also be associated with a particular vocabulary. They are there to provide keywords to a search engine so that users can more easily find the items they are looking for. AXAEM uses Solr as its search engine. Click OK to save your changes, and Cancel when your terms are complete.
+
+![Indexing Terms](https://archives.utah.gov/community/axaem/files/schedules-individualitem-indexing.jpg)
+
+After editing an amendment, click OK to go back to the previous screen (the table displaying all items), and notice which other buttons have now become enabled (Discontinue, Consolidate, etc.).
 
 ![Amend Item](https://archives.utah.gov/community/axaem/files/schedules-amenditem2.jpg)
 
-Click Consolidate Item.
+To merge or split items, click Consolidate Item.
 
 ![Amend Item](https://archives.utah.gov/community/axaem/files/schedules-consolidate.jpg)
 
-In the bottom pane, it is displaying all eligible items available for consolidating into, meaning those with an amendment that has not yet been finalized. Both the "from" and "to" sides of the consolidation must have an amendment created first before the consolidation action takes place. If a schedule is being split between one or more other schedules, all of them must have a new amendment first, even if other content is not changing. Select a row from the bottom pane and click Add Item.
+In the bottom pane, it is displaying all eligible items available for consolidating into, meaning those with an amendment that has not yet been finalized. Both the "from" and "to" sides of the consolidation must have an amendment created first before the consolidation action takes place. If a schedule is being split between one or more other schedules, all of them must have a new amendment first, even if other content is not changing. The item or items that you want to consolidate an item into must be a general retention schedule (GRS) item and must have a status of Draft, Ready to Submit, or Approved. So, the only items that should be listed in the bottom pane are GRS items that are in the process of being amended. When you consolidate an item into another item, the status of the target item is changed back to Draft if it is not already Draft. The reasoning here is that by consolidating an item into it you may have broadened the scope of the item to include additional records and the updated item should be reviewed and approved. Select a row from the bottom pane and click Add Item. If an item is being consolidated into more than one item (i.e. being split into two new or otherwise existing items), add more.
 
 ![Consolidate Item](https://archives.utah.gov/community/axaem/files/schedules-consolidate2.jpg)
 
@@ -34,7 +76,7 @@ A popup will display a warning:
 
 ![Consolidate Item](https://archives.utah.gov/community/axaem/files/schedules-consolidate3.jpg)
 
-Click Yes, and the item will be displayed in the top pane. The actual consolidation of items will not be finished until the status of both amendments becomes finalized. Click OK to return to the previous screen.
+Click Yes, and the item will be displayed in the top pane. The actual consolidation of items will not be finished until the status of both amendments becomes finalized, although approval can be sent through simple workflows instead of more complex ones. Click OK to return to the previous screen.
 
 Double-click a row (or click View) to return to the item detail page, then click Item Status:
 
@@ -48,7 +90,7 @@ When an item in is Draft status, the only status update that can be made is to c
 
 ![Item Status](https://archives.utah.gov/community/axaem/files/schedules-itemstatus-readytosubmit.jpg)
 
-If you click on Item Status again, more options are available on the Item Status dropdown field: Draft, Ready to Submit, and Submitted. If saved back to Draft, the schedule can be edited again or deleted. If Submitted is selected, other fields immediately open up for editing, to include an approval workflow:
+If you click on Item Status again, more options are available on the Item Status dropdown field: Draft, Ready to Submit, and Submitted. If saved back to Draft, the schedule can be edited again or deleted. If Submitted is selected, other fields immediately open up for editing, to include an approval workflow.
 
 ![Item Status](https://archives.utah.gov/community/axaem/files/schedules-itemstatus-submitted.jpg)
 
@@ -60,7 +102,29 @@ Save the Submitted status and go back into the Status screen. If any approval wo
 
 ![Item Status](https://archives.utah.gov/community/axaem/files/schedules-itemstatus-workflows.jpg)
 
-Workflow steps can also be edited through the State Records Committee menu and associated screens, which handles approvals as a batch. When an item has been approved at all points in the workflow, the status can be changed to Approved. Be sure that all approval dates have been entered. The Decision Date field is for marking a local approval that updates the item but does not change the retention approval date received from an official governing body. After the approval status has been saved, the next status available is Finalized. Until an item is finalized, it is not complete. State Records Committee actions will Approve and Finalize in a single step for efficiency, but they can be done separately.
+Workflow steps can also be edited through the State Records Committee menu and associated screens, which handles approvals as a batch. When an item has been approved at all points in the workflow, the status can be changed to Approved. Be sure that all approval dates have been entered. The Decision Date field is for marking a local approval that updates the item but does not change the retention approval date received from an official governing body. After the approval status has been saved, the next status available is Finalized. Until an item is finalized, it is not complete. State Records Committee actions will Approve and Finalize in a single step for efficiency, but they can be done separately in this window.
+
+Underneath the workflow steps in the Item Status screen are a set of buttons:
+
+![Workflow Buttons](https://archives.utah.gov/community/axaem/files/schedules-itemstatus-workflow-buttons.jpg)
+
+The first one that looks like a plus sign allows you to add additional workflow steps. The button with the minus sign allows you to delete a workflow step. The button with the pencil allows you to edit one. Click a row in the workflow table and then click the pencil button:
+
+![Workflow Detail](https://archives.utah.gov/community/axaem/files/schedules-itemstatus-workflow-detail.jpg)
+
+This screen allows you to indicate how email notifications should be sent out when the status of a schedule changes, as well as upload documentation associated with approvals. Click the Plus sign button under the Email section.
+
+![Email](https://archives.utah.gov/community/axaem/files/schedules-itemstatus-workflow-email.jpg)
+
+The Event Type corresponds with the status category, such as Submitted or Approved. Email addresses can come from an existing mailing list record, or be added directly here. Click OK to save your changes or Exit to cancel.
+
+Click on the Plus sign button under Related Documents section.
+
+![Email](https://archives.utah.gov/community/axaem/files/schedules-itemstatus-workflow-upload.jpg)
+
+Attach any documents you like and click Upload.
+
+Workflow steps appear in an order that has been pre-established. The level numbers that appear will group steps so that all steps with a Level 1 must take place before before steps with a Level 2. You may rearrange the order of these steps by using the button with the Down Arrow. (If the row you pick isn't the first one, an Up Arrow will appear for your use as well.)
 
 
 
