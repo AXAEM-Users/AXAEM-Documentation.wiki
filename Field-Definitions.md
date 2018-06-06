@@ -29,6 +29,7 @@ AXAEM is divided into several modules. The following spreadsheets identify field
 * [RLN](https://archives.utah.gov/community/axaem/files/RLN-FIELD.xlsx) -- Catalog
 * [RMQ](https://archives.utah.gov/community/axaem/files/RMQ-FIELD.xlsx) -- Records Management Questions
 * [RTM](https://archives.utah.gov/community/axaem/files/RTM-FIELD.xlsx) -- Rights Management
+* [SCH](https://archives.utah.gov/community/axaem/files/SCH-FIELD.xlsx) -- Schedules
 * [SER](https://archives.utah.gov/community/axaem/files/SER-FIELD.xlsx) -- Series Schedules Submitted via Web
 * [SIP](https://archives.utah.gov/community/axaem/files/SIP-FIELD.xlsx) -- Submission Information Packages
 * [SLR](https://archives.utah.gov/community/axaem/files/SLR-FIELD.xlsx) -- Solr Search Engine
