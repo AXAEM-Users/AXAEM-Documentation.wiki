@@ -46,19 +46,19 @@ The options here include "destroy", "transfer to Archives", or "may transfer". T
 
 Several different types of notes can be added to the item, and work similarly to editing an item's description. Click Record Tags.
 
-![Record Tags](https://archives.utah.gov/community/axaem/files/schedules-individualitem-recordtags.jpg)
+![Record Tags](https://archives.utah.gov/community/axaem/files/schedules-individualitems-recordtags.jpg)
 
 Click Add.
 
-![Record Tags](https://archives.utah.gov/community/axaem/files/schedules-individualitem-addtags.jpg)
+![Record Tags](https://archives.utah.gov/community/axaem/files/schedules-individualitems-addtags.jpg)
 
 Pick a tag from the data lookup list. An authority file of these terms exists to support efficient filtering and avoid synonyms. Click the magnifying glass to the right of the Tag field to access the list. Save your changes, then click Cancel to return to the Detail screen.
 
-![Record Tags](https://archives.utah.gov/community/axaem/files/schedules-individualitem-recordtags-list.jpg)
+![Record Tags](https://archives.utah.gov/community/axaem/files/schedules-individualitems-recordtags-list.jpg)
 
 Click Indexing Terms, and then click New to add a new term. Indexing terms are free-form and could be submitted by external users through a web form. They may also be associated with a particular vocabulary. They are there to provide keywords to a search engine so that users can more easily find the items they are looking for. AXAEM uses Solr as its search engine. Click OK to save your changes, and Cancel when your terms are complete.
 
-![Indexing Terms](https://archives.utah.gov/community/axaem/files/schedules-individualitem-indexing.jpg)
+![Indexing Terms](https://archives.utah.gov/community/axaem/files/schedules-individualitems-indexing.jpg)
 
 After editing an amendment, click OK to go back to the previous screen (the table displaying all items), and notice which other buttons have now become enabled (Discontinue, Consolidate, etc.).
 
