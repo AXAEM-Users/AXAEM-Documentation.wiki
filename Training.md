@@ -44,7 +44,7 @@ Return to the Training Session Detail screen.
 
 ![Training Sessions](https://archives.utah.gov/community/axaem/files/training-sessions-detail.jpg)
 
-Add a topic and description of this particular session, if needed. If the Notifications checkbox is checked, registrants will be automatically send invitations and updates if details in the screen change. If you want to make a small update such as correct a typo and not have a notification of the change go out, first uncheck the Notifications checkbox, save the record, then go back in and make your change. Remember to put the checkmark back so that future registrants can receive the calendar invitation.
+Add a topic and description of this particular session, if needed. If the Notifications checkbox is checked, registrants will be automatically sent invitations and updates if details in the screen change. If you want to make a small update such as correct a typo and not have a notification of the change go out, first uncheck the Notifications checkbox, save the record, then go back in and make your change. Remember to put the checkmark back so that future registrants can receive the calendar invitation.
 
 Users can register for a class themselves through the Archives' web interface, or they can be added manually by trainers.
 
