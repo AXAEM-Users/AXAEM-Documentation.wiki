@@ -36,6 +36,8 @@ Then click the Parameters tab and choose Manage Email/Gmail accounts.
 
 Then click Organizational Accounts.
 
+![Email Parameters](https://archives.utah.gov/community/axaem/files/training-security-orgemail-link.jpg)
+
 ![Email Parameters](https://archives.utah.gov/community/axaem/files/training-security-orgemail.jpg)
 
 To update the API key, which is a long string of random characters and numbers, click a row and then click API Key. The key can be obtained through the same process used when harvesting email from Gmail accounts (see system documentation for Electronic Records Export Menu). The user must have rights to access and authenticate to these accounts to obtain the API key. Each time a password is changed, the API key needs to be updated here for the feature to continue to work. 
@@ -74,5 +76,153 @@ The certificate looks like this:
 
 Click Exit and then Exit again to return to the Training Menu.
 
+Click In-Person Training Common Locations.
 
+![Common Locations](https://archives.utah.gov/community/axaem/files/training-commonlocations-link.jpg) 
+
+![Common Locations](https://archives.utah.gov/community/axaem/files/training-commonlocations.jpg) 
+
+Adding an address to a commonly-used training location means it only has to be done once, and then referenced in the Training Sessions screen. Click Exit to return to the menu.
+
+Click In-Person Training Sessions by Date.
+
+![Sessions by Date](https://archives.utah.gov/community/axaem/files/training-sessionsbydate-link.jpg) 
+
+![Sessions by Date](https://archives.utah.gov/community/axaem/files/training-sessionsbydate.jpg)
+
+You may sort the columns by clicking on column headers to review dates in reverse order if desired. This provides quick access to a training session without having to remember which class it is associated with. You cannot drill down to the session detail screen from here, but you can do certain actions such as email registrants or print sign-in sheets.
+
+Click Exit to return to the Training Menu.
+
+The next set of options support online testing, used for certification of records officers, and mandated by Utah law. Authorized Records Officers (or AROs), are required to certify annually that they are competent in records management principles and in Utah's Government Records Access and Management Act (GRAMA). To that end, users must login to the Archives' website, launch a test, and pass it, every year. These menu options support this process.
+
+Click Records Officers Newly Signed Up.
+
+![New ARO Sessions](https://archives.utah.gov/community/axaem/files/training-newaro-link.jpg)
+
+Each time an ARO authenticates in the website, they receive a session ID, which is linked to their Mailing List record in AXAEM. From here, you can see if they took a test or not.
+
+![New ARO Sessions](https://archives.utah.gov/community/axaem/files/training-newaro.jpg)
+
+![New ARO Test](https://archives.utah.gov/community/axaem/files/training-newaro-test.jpg)
+
+Click Exit to return to the menu.
+
+You can also navigate directly to a test from Records Officer Test Submissions to view the same screen as above.
+
+![New ARO Test](https://archives.utah.gov/community/axaem/files/training-testsubmissions-link.jpg)
+
+To view scores, click Table of Scores from Online Test.
+
+![Scores](https://archives.utah.gov/community/axaem/files/training-tableofscores-link.jpg)
+
+![Scores](https://archives.utah.gov/community/axaem/files/training-tableofscores.jpg)
+
+Entries will be repeated in the same records officer supports multiple entities. 
+
+Click Exit to return to the Training Menu.
+
+Click on Email Templates
+
+![Email Templates](https://archives.utah.gov/community/axaem/files/training-emailtemplates-link.jpg)
+
+Press Enter to bring up the first record.
+
+![Email Templates](https://archives.utah.gov/community/axaem/files/training-emailtemplates.jpg)
+
+Email templates are used to set up standard messages that go out in relation to online training. If certification is due, reminders will be sent. If certification has expired, additional notices will be sent. Also, Chief Administrative Officers (or CAOs), will be sent reminders to update or review their records officer appointments.
+
+Click Preview Message.
+
+![Email Templates](https://archives.utah.gov/community/axaem/files/training-emailtemplates2.jpg)
+
+Click Close, and then click Continue to see how this message is built.
+
+![Email Templates](https://archives.utah.gov/community/axaem/files/training-emailtemplates3.jpg)
+
+Select a row and click Continue.
+
+![Email Templates](https://archives.utah.gov/community/axaem/files/training-emailtemplates4.jpg)
+
+In this example, a mail merge field is being set, with text or space surrounding the field value. Click Exit to return to the list of template rows for this message. Pick another row, this time using standard text.
+
+![Email Templates](https://archives.utah.gov/community/axaem/files/training-emailtemplates5.jpg)
+
+Click OK to save any changes, or Exit to return to the list. Click Cancel to view the main template screen (note the template record has advanced to the next one available, not the one you just edited), and then Exit to return to the menu.
+
+Click Generate Email Reminders (either for CAO or ARO).
+
+![Generate Reminders](https://archives.utah.gov/community/axaem/files/training-generatereminders-link.jpg)
+
+![Generate Reminders](https://archives.utah.gov/community/axaem/files/training-generatereminders-cao.jpg)
+
+A query will ask you to identify the set of CAOs who should receive a message, and which message should be sent. Note that messages can also be setup to be sent automatically through a cron job. Set the values you need and click Continue.
+
+![Generate Reminders](https://archives.utah.gov/community/axaem/files/training-generatereminders-cao2.jpg)
+
+The final screen asks you to verify the list of recipients. You can change your mind at this point. If you have names selected and click Continue, the email will be sent.
+
+Click Exit to return to the Training Menu.
+
+![Message Parameters](https://archives.utah.gov/community/axaem/files/training-messageparam-link.jpg)
+
+![Message Parameters](https://archives.utah.gov/community/axaem/files/training-messageparam.jpg)
+
+This screen ties user-developed templates to specific actions built within the programming of the application, so that the right message will be sent at the right event point.
+
+Click Exit to return to the Training Menu.
+
+Click on Certification Instructions.
+
+![Certification Instructions](https://archives.utah.gov/community/axaem/files/training-certinstructions-link.jpg)
+
+![Certification Instructions](https://archives.utah.gov/community/axaem/files/training-certinstructions.jpg)
+
+You may add information for test-takers to review as they are certifying. Click Cancel to return to the menu.
+
+Click Tests.
+
+![Tests](https://archives.utah.gov/community/axaem/files/training-tests-link.jpg)
+
+![Tests](https://archives.utah.gov/community/axaem/files/training-tests.jpg)
+
+Tests have been set up so that new versions can be worked on while the old ones are still active, then swapped out and made live when ready. The Test Active checkbox must be checked for the test to become live. You may also determine how long users have to pass the test after starting it, measured in days. The link to the testing materials (the open-book resources being tested on) will appear to users if provided here.
+
+Click View Modules.
+
+![Modules](https://archives.utah.gov/community/axaem/files/training-tests-modules.jpg)
+
+One or more modules can be associated with a test. Test questions are linked to modules in a way that prevents the same question being asked twice in the same test.
+
+Click Questions.
+
+![Questions](https://archives.utah.gov/community/axaem/files/training-tests-questions.jpg)
+
+If you select on a question, you can move it up or down in the list to control the order that users see it. You can also view the whole question and the answers by clicking on the View Question button.
+
+Click Exit and then Exit again to return to the Training Menu.
+
+Click Questions.
+
+![Questions](https://archives.utah.gov/community/axaem/files/training-questions-link.jpg)
+
+![Questions](https://archives.utah.gov/community/axaem/files/training-questions.jpg)
+
+A question may be one of several types: checkboxes, dropdown list, open text, radio buttons, or true/false. 
+
+Click View Answers
+
+![Questions](https://archives.utah.gov/community/axaem/files/training-answers.jpg)
+
+Enter the answers to the question here, and be sure to mark which one is the correct answer.
+
+Click Exit to return to the previous screen.
+
+Click Where Used to see which tests are using this particular question.
+
+![Where Used](https://archives.utah.gov/community/axaem/files/training-questions-whereused.jpg)
+
+If a question needs to be edited for a new version of the test, click Duplicate Question, and then set the Activate Date and Retire Date values for both the old and new. Once Duplicate Question has been clicked, a new record will be added at the end of the set of questions.
+
+Click Exit.
 
