@@ -4,7 +4,7 @@ The currently-used Entities module is being rewritten to provide more robust sup
 
 The new one looks like this:
 
-![EAC Input](https://archives.utah.gov/community/axaem/files/entities-eac-identify.jpg)
+![EAC Input](https://archives.utah.gov/community/axaem/files/entities-eac-identity.jpg)
 
 This is where new forms of names for the entity can be added, with additional metadata such as dates. Click on the Manage All Names button underneath the Official Name.
 
