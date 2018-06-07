@@ -110,7 +110,7 @@ Click Exit to return to the menu.
 
 You can also navigate directly to a test from Records Officer Test Submissions to view the same screen as above.
 
-![New ARO Test](https://archives.utah.gov/community/axaem/files/training-testsubmissions-link.jpg)
+![New ARO Test](https://archives.utah.gov/community/axaem/files/training-test-submissions-link.jpg)
 
 To view scores, click Table of Scores from Online Test.
 
