@@ -52,7 +52,7 @@ Click General Context.
 
 ![General Context](https://archives.utah.gov/community/axaem/files/entities-eac-generalcontext.jpg)
 
-You have choices in the note types you want to add (paragraphs, outlines, citations, or lists). Click Cancel and then click Biography/History.
+You have choices in the note types you want to add (paragraphs, outlines, citations, or lists). 
 
 An Outline looks like this:
 
@@ -65,6 +65,8 @@ A list looks like this:
 The Citation screen looks like this:
 
 ![Citation](https://archives.utah.gov/community/axaem/files/entities-eac-citation.jpg)
+
+Click Cancel and then click Biography/History.
 
 ![Biography/History](https://archives.utah.gov/community/axaem/files/entities-eac-bioghist.jpg)
 
