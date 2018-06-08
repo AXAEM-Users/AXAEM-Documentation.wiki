@@ -3,3 +3,50 @@ The State Records Committee is a body that has two primary functions: approve th
 Go to the State Records Committee menu and click Appeals:
 
 ![SRC Appeals](https://archives.utah.gov/community/axaem/files/src-appeals-link.jpg)
+
+Provide a key value and click OK to bring up a record.
+
+![SRC Appeals](https://archives.utah.gov/community/axaem/files/src-appeals.jpg)
+
+Click on Petitions.
+
+![SRC Petitions](https://archives.utah.gov/community/axaem/files/src-appeals-petitions.jpg)
+
+Initial petitions are recorded here. The URL is to the documentation that the State Records Committee will review in its decisionmaking. Click Cancel to return to the previous screen.
+
+Click on Decisions.
+
+![SRC Decisions](https://archives.utah.gov/community/axaem/files/src-appeals-decisions.jpg)
+
+Final rulings are stored here, both the full text, and a link to the decision as posted on the Archives' website. Click Cancel to return to the previous screen.
+
+Click Court Rulings.
+
+![Court Rulings](https://archives.utah.gov/community/axaem/files/src-appeals-court.jpg)
+
+Any court rulings related to this matter are recorded here. Courts review State Records Committee cases de novo (meaning they consider it a new case rather than a continuation of an old one). Click Cancel to return to the previous screen.
+
+Additional petitioners and respondents can also be added. While respondents are already part of the database as an entity, petitioners are not. They can be added to an authority file, which could ease future searching and a more consistent display of names, as individuals sometimes have multiple appeals, and use different forms of their name each time. The decision paperwork always displays the form of the name used at the time.
+
+Click Cancel to return to the State Records Committee Menu.
+
+Click Decisions Table.
+
+![Decisions Table](https://archives.utah.gov/community/axaem/files/src-appeals-decisionstable-link.jpg)
+
+This is a quick way to access a particular appeal, as different columns may be sorted to your need.
+
+![Decisions Table](https://archives.utah.gov/community/axaem/files/src-appeals-table.jpg)
+
+Click Exit to return to the State Records Committee Menu.
+
+Click Petitioners.
+
+![Petitioners](https://archives.utah.gov/community/axaem/files/src-petitioners-link.jpg)
+
+![Petitioners](https://archives.utah.gov/community/axaem/files/src-petitioners.jpg)
+
+This is the name authority file for petitioners.
+
+
+
