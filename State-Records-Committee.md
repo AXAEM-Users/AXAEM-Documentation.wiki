@@ -52,5 +52,18 @@ The Print Final option shows a similar report but includes signature lines for t
 
 From the list of items, you may also withdraw a schedule from consideration, reschedule it to another date, or view the item's details, which take you to the schedule item screen:
 
-![Item Draft](https://archives.utah.gov/community/axaem/files/src-meetings-itemview.jpg)
+![Item View](https://archives.utah.gov/community/axaem/files/src-meetings-itemview.jpg)
 
+Cancel and return to the State Records Committee Menu.
+
+Click Schedule Revision Status Table.
+
+![Revision Table](https://archives.utah.gov/community/axaem/files/src-schedule-table-link.jpg)
+
+Then click an item in the list to enable buttons below. Only buttons appropriate for the stage the item is in will become active.
+
+![Revision Table](https://archives.utah.gov/community/axaem/files/src-schedule-table.jpg)
+
+This is a quick way for the user to see which schedules are being worked on. From here, you can drill down to see more information about the item and its status from the Schedules module. Click Exit and return to the State Records Committee menu.
+
+The Change Executive Secretary option leads you to a field where you can update the name of Executive Secretary of the State Records Committee, which prints on some reports. The Appeals, Decisions Table, and Petitioners options are described in a separate document. The Open Records Portal is a website managed by the Utah State Archives to help governmental entities manage their public records requests. It integrates with and uses the same software as AXAEM, but is not technically a part of AXAEM. Other states may request the code, however. See [https://openrecords.utah.gov](Open Records Portal).
