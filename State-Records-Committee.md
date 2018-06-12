@@ -1,4 +1,4 @@
-The State Records Committee Menu was created to provide a way to manage retention schedules as they move through the approval process by the State Records Committee (SRC). A link to the Open Records Portal Menu was added to facilitate that functionality, but that is described in a separate document. The [Appeals and Decisions](https://github.com/AXAEM-Users/AXAEM-Documentation/wiki/Appeal-Hearings) options are also described in a separate document.
+The State Records Committee is a body that has two primary functions: approve the retention and disposition of record series, and be an appeals board for records requests which have been denied by agencies. Retention schedules are approved through regularly-held meetings. The appeals function is an administrative remedy available to the public without having to go to court. Therefore the appeal decisions made by the State Records Committee become a sort of case law for the Committee. The State Records Committee menu supports both functions. It manages retention schedules as they move through the approval process by the State Records Committee (SRC), and documents appeals. The Open Records Portal, which can be managed through this menu, is a website created by the Utah State Archives to help governmental entities manage their public records requests. It integrates with and uses the same software as AXAEM, but is not technically a part of AXAEM. Other states may request the code, however. See [https://openrecords.utah.gov](https://openrecords.utah.gov).
 
 ![SRC Menu](https://archives.utah.gov/community/axaem/files/src-tab1.jpg)
 
@@ -66,4 +66,54 @@ Then click an item in the list to enable buttons below. Only buttons appropriate
 
 This is a quick way for the user to see which schedules are being worked on. From here, you can drill down to see more information about the item and its status from the Schedules module. Click Exit and return to the State Records Committee menu.
 
-The Change Executive Secretary option leads you to a field where you can update the name of Executive Secretary of the State Records Committee, which prints on some reports. The Appeals, Decisions Table, and Petitioners options are described in a separate document. The Open Records Portal is a website managed by the Utah State Archives to help governmental entities manage their public records requests. It integrates with and uses the same software as AXAEM, but is not technically a part of AXAEM. Other states may request the code, however. See [https://openrecords.utah.gov](https://openrecords.utah.gov).
+The Change Executive Secretary option leads you to a field where you can update the name of Executive Secretary of the State Records Committee, which prints on some reports. 
+
+Click Appeals:
+
+![SRC Appeals](https://archives.utah.gov/community/axaem/files/src-appeals-link.jpg)
+
+Provide a key value and click OK to bring up a record.
+
+![SRC Appeals](https://archives.utah.gov/community/axaem/files/src-appeals.jpg)
+
+Click on Petitions.
+
+![SRC Petitions](https://archives.utah.gov/community/axaem/files/src-appeals-petitions.jpg)
+
+Initial petitions are recorded here. The URL is to the documentation that the State Records Committee will review in its decisionmaking. Click Cancel to return to the previous screen.
+
+Click on Decisions.
+
+![SRC Decisions](https://archives.utah.gov/community/axaem/files/src-appeals-decisions.jpg)
+
+Final rulings are stored here, both the full text, and a link to the decision as posted on the Archives' website. Click Cancel to return to the previous screen.
+
+Click Court Rulings.
+
+![Court Rulings](https://archives.utah.gov/community/axaem/files/src-appeals-court.jpg)
+
+Any court rulings related to this matter are recorded here. Courts review State Records Committee cases de novo (meaning they consider it a new case rather than a continuation of an old one). Click Cancel to return to the previous screen.
+
+Additional petitioners and respondents can also be added. While respondents are already part of the database as an entity, petitioners are not. They can be added to an authority file, which could ease future searching and a more consistent display of names, as individuals sometimes have multiple appeals, and use different forms of their name each time. The decision paperwork always displays the form of the name used at the time.
+
+Click Cancel to return to the State Records Committee Menu.
+
+Click Decisions Table.
+
+![Decisions Table](https://archives.utah.gov/community/axaem/files/src-appeals-decisionstable-link.jpg)
+
+This is a quick way to access a particular appeal, as different columns may be sorted to your need.
+
+![Decisions Table](https://archives.utah.gov/community/axaem/files/src-appeals-table.jpg)
+
+Click Exit to return to the State Records Committee Menu.
+
+Click Petitioners.
+
+![Petitioners](https://archives.utah.gov/community/axaem/files/src-petitioners-link.jpg)
+
+![Petitioners](https://archives.utah.gov/community/axaem/files/src-petitioners.jpg)
+
+This is the name authority file for petitioners.
+
+
