@@ -146,7 +146,7 @@ Type a disposition authority identifier, in this example GRS-1721 and click OK.
 
 Click OK again, and you will be taken to the detail page for that item.
 
-![GRS-1721](https://archives.utah.gov/community/axaem/files/schedules-maintainbykey-grs-1721-detail.jpg)
+![GRS-1721](https://archives.utah.gov/community/axaem/files/schedules-grs-1721-detail.jpg)
 
 Click Cancel and return to the Schedules Menu.
 
