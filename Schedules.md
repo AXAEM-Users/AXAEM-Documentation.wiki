@@ -126,5 +126,41 @@ Attach any documents you like and click Upload.
 
 Workflow steps appear in an order that has been pre-established. The level numbers that appear will group steps so that all steps with a Level 1 must take place before before steps with a Level 2. You may rearrange the order of these steps by using the button with the Down Arrow. (If the row you pick isn't the first one, an Up Arrow will appear for your use as well.)
 
+Click Cancel until you return to the Schedules Menu.
 
+Click Maintain Schedule Items (Access by Key).
+
+![Schedules Items](https://archives.utah.gov/community/axaem/files/schedules-maintainbykey-link.jpg)
+
+![Schedules Items](https://archives.utah.gov/community/axaem/files/schedules-maintainbykey.jpg)
+
+The default key being used here is the Item ID, which is a local identifier. It might be populated with a series number, if using the Schedules module to edit record-specific schedules, or an old general schedule number, such as SG-1-34. To change the lookup key or sort order, click Change Key on the toolbar (or press F3). This will bring up a list of alternative keys to use instead. Click Disposition Authority.
+
+![Change Key](https://archives.utah.gov/community/axaem/files/schedules-maintainbykey-selectpath.jpg)
+
+![Disposition Authority](https://archives.utah.gov/community/axaem/files/schedules-maintainbykey-dispauth.jpg)
+
+Type a disposition authority identifier, in this example GRS-1721 and click OK.
+
+![Disposition Authority](https://archives.utah.gov/community/axaem/files/schedules-maintainbykey-grs-1721.jpg)
+
+Click OK again, and you will be taken to the detail page for that item.
+
+![GRS-1721](https://archives.utah.gov/community/axaem/files/schedules-maintainbykey-grs-1721-detail.jpg)
+
+Click Cancel and return to the Schedules Menu.
+
+Click Schedule Items Revision Status Table.
+
+![Status Table](https://archives.utah.gov/community/axaem/files/schedules-statustable-link.jpg)
+
+![Status Table](https://archives.utah.gov/community/axaem/files/schedules-statustable.jpg)
+
+Click a row and the buttons below will become enabled, depending on the status of the item.
+
+Click Exit and return to the Schedules Menu.
+
+![Update](https://archives.utah.gov/community/axaem/files/schedules-update-link.jpg)
+
+This update process will change the value of the Active checkbox on an item based upon the effective dates placed on the item. The update runs automatically every day, but can be launched by users if there is a need. It takes a few minutes to run.
 
