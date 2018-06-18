@@ -212,3 +212,72 @@ Click Edit to go into Change Mode.
 
 Workflows for any approval process can be simple or elaborate. If multiple signatures need to be gathered, and in a particular sequence, then it is a little more elaborate. Provide a descriptive name for the workflow, which will display on certain screens that reference it. You can make a template active or inactive through the checkbox. If an approval body always follows a particular workflow, then you can set one up as the default, and also set up other workflows as alternates for special circumstances. Identify which approval body should use this workflow. Within the table, there are buttons below that allow you to add or delete steps, or move them around in the list, as well as determine the level that a step should be. Levels are used to control sequence. Every item with the same level can happen in any order, and lower numbers must always be completed before higher level numbers can begin. The Approval Type is the manner in which approval is received. The Rcpt column stands for Receipt Required, meaning a signature is required to be received. The Sched checkbox stands for Scheduled, meaning the approval body schedules meetings to determine approval.
 
+Click Cancel and return to the Schedules Menu.
+
+Click Maintain Workflow Approval Steps.
+
+![Approval Steps](https://archives.utah.gov/community/axaem/files/schedules-approvalsteps-link.jpg)
+
+![Approval Steps](https://archives.utah.gov/community/axaem/files/schedules-approvalsteps.jpg)
+
+Select a record, or add new.
+
+![Approval Steps](https://archives.utah.gov/community/axaem/files/schedules-approvalsteps-select.jpg)
+
+Click on the Edit button below the Approval Step Detail section. Edit any metadata needed, which serve as default settings for this approval step. To include sending an email as part of the approval process, click the + button in the email section.
+
+![Approval Steps](https://archives.utah.gov/community/axaem/files/schedules-approvalsteps-email.jpg)
+
+The Specify Event Type field offers these options:
+* Submission
+* Approval
+* Denial
+
+The Position within Entity field offers these options:
+* Records Officer
+* Records Contact
+* State Records Committee
+* Chief Admin Officer
+* Chief Exec Officer
+* Records Center Contact
+* Director
+* Responsible Authority
+* Micrographics Contact
+* GRAMA Officer
+* Rec Officer Training
+* Contact is Entity
+* Transfer Agent
+* Donor
+* Agency Portal User
+
+You may either identify people by position above, or an individual contact already identified in the Mailing List, or simply provide an email address without adding them to the Mailing List. An email will be sent when the event (submission, approval, denial) has happened. 
+
+Click OK to save your changes or Exit to Cancel.
+
+The email text is contained in email template files found in the Schedules Menu, File Maintenance tab.
+
+Click E-Mail Message Templates.
+
+![Email Templates](https://archives.utah.gov/community/axaem/files/schedules-emailtemplates-link.jpg)
+
+![Email Templates](https://archives.utah.gov/community/axaem/files/schedules-emailtemplates.jpg)
+
+Click Add in the Email Template Name section.
+
+![Email Templates](https://archives.utah.gov/community/axaem/files/schedules-emailtemplates-add.jpg)
+
+Click OK to save your template name. Select the template you just added, and then click Add in the Email Template in Each Repository section.
+
+Provide an email address that this email will be sent from. Gmail accounts need to have their authentication tokens already stored in AXAEM. Provide a subject and body of the message. Click Save to save the information.
+
+Return to the Schedules Menu, Manage tab.
+
+Click Maintain Workflow Approval Reviewers.
+
+![Approval Reviewers](https://archives.utah.gov/community/axaem/files/schedules-approvalreviewers-link.jpg)
+
+![Approval Reviewers](https://archives.utah.gov/community/axaem/files/schedules-approvalreviewers.jpg)
+
+This provides a list of approval bodies, and indicates whether or not that body's decision should always stand as the "approval date" for retention even if minor changes to other data elements are approved by a different approval body, such as an internal committee. If the Update Approval Data checkbox is checked, then subsequent decisions and approvals by this body will update the retention approval date. If the approval body is associated with regularly scheduled meetings, then you may select the record and drill down to see meeting times.
+
+![Approval Meetings](https://archives.utah.gov/community/axaem/files/schedules-approvalreviewers-meetings.jpg)
