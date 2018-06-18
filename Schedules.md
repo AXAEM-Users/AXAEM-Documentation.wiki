@@ -164,3 +164,51 @@ Click Exit and return to the Schedules Menu.
 
 This update process will change the value of the Active checkbox on an item based upon the effective dates placed on the item. The update runs automatically every day, but can be launched by users if there is a need. It takes a few minutes to run.
 
+To create subject/function-based categories for schedules, click Maintain Schedule / Item Tags.
+
+![Item Tags](https://archives.utah.gov/community/axaem/files/schedules-itemtags-link.jpg)
+
+![Item Tags](https://archives.utah.gov/community/axaem/files/schedules-itemtags.jpg)
+
+These tags will be used as facets in the [online search engine](https://axaemarchives.utah.gov/solr/axaem/GRSItem) for schedules.
+
+![Search Engine](https://archives.utah.gov/community/axaem/files/schedules-solr.jpg)
+
+Click Maintain Schedule / Item Approval Entities.
+
+![Approval Entities](https://archives.utah.gov/community/axaem/files/schedules-approvalentities-link.jpg)
+
+![Approval Entities](https://archives.utah.gov/community/axaem/files/schedules-approvalentities.jpg)
+
+List each approval body that can make official decisions about retention schedules. The Applicable Revision Types field accepts values of "All Revision Types" and "Edited Items Only." The Approval Requirements field accepts values of "Workflow Required", "Workflow Optional", "Entity Approval", and "Entity Auto-Approval." These options influence the steps that are automatically assigned when a user chooses the approval body to send an item to. Click Close to return to the Schedule Menu.
+
+Click Maintain Approval Signature Blocks.
+
+![Signature Blocks](https://archives.utah.gov/community/axaem/files/schedules-signatureblocks-link.jpg)
+
+![Signature Blocks](https://archives.utah.gov/community/axaem/files/schedules-signatureblocks.jpg)
+
+This input process provides options to print signature blocks on selected reports, and determine where on the page they will appear. These decisions can be called within a report's query:
+
+![Signature Blocks](https://archives.utah.gov/community/axaem/files/schedules-signatureblocks-print.jpg)
+
+Click Cancel and return to the Schedules menu. Click State Records Committee Meetings.
+
+![SRC Meetings](https://archives.utah.gov/community/axaem/files/schedules-srcmeetings-link.jpg)
+
+![SRC Meetings](https://archives.utah.gov/community/axaem/files/schedules-srcmeetings.jpg)
+
+This option is also available from the State Records Committee Menu and is described in a separate document. It is linked here for convenience in viewing where schedules are in the approval workflow.
+
+Click Cancel and return to the Schedules menu. Click Maintain Workflow Templates.
+
+![Workflow Templates](https://archives.utah.gov/community/axaem/files/schedules-workflowtemplates-link.jpg)
+
+![Workflow Templates](https://archives.utah.gov/community/axaem/files/schedules-workflowtemplates.jpg)
+
+Click Edit to go into Change Mode.
+
+![Workflow Templates](https://archives.utah.gov/community/axaem/files/schedules-workflowtemplates-change.jpg)
+
+Workflows for any approval process can be simple or elaborate. If multiple signatures need to be gathered, and in a particular sequence, then it is a little more elaborate. Provide a descriptive name for the workflow, which will display on certain screens that reference it. You can make a template active or inactive through the checkbox. If an approval body always follows a particular workflow, then you can set one up as the default, and also set up other workflows as alternates for special circumstances. Identify which approval body should use this workflow. Within the table, there are buttons below that allow you to add or delete steps, or move them around in the list, as well as determine the level that a step should be. Levels are used to control sequence. Every item with the same level can happen in any order, and lower numbers must always be completed before higher level numbers can begin. The Approval Type is the manner in which approval is received. The Rcpt column stands for Receipt Required, meaning a signature is required to be received. The Sched checkbox stands for Scheduled, meaning the approval body schedules meetings to determine approval.
+
