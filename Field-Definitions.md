@@ -1,6 +1,8 @@
-AXAEM is divided into several modules. The following spreadsheets identify fields used, current as of May 2016:
+AXAEM is divided into several modules. The following spreadsheets identify fields used, current as of June 2018:
 
+* [ALI](https://archives.utah.gov/community/axaem/files/APR-FIELD.xlsx) -- Agency Local Inventory
 * [APR](https://archives.utah.gov/community/axaem/files/APR-FIELD.xlsx) -- Appraisal
+* [AWP](https://archives.utah.gov/community/axaem/files/APR-FIELD.xlsx) -- Agency Self-Service Portal
 * [BIB](https://archives.utah.gov/community/axaem/files/BIB-FIELD.xlsx) -- Bibliographic Records
 * [BMS](https://archives.utah.gov/community/axaem/files/BMS-FIELD.xlsx) -- Box Management System
 * [DAT](https://archives.utah.gov/community/axaem/files/DAT-FIELD.xlsx) -- System Data Documentation
