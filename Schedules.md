@@ -52,7 +52,7 @@ Click Add.
 
 ![Record Tags](https://archives.utah.gov/community/axaem/files/schedules-individualitems-addtags.jpg)
 
-Pick a tag from the data lookup list. An authority file of these terms exists to support efficient filtering and avoid synonyms. Click the magnifying glass to the right of the Tag field to access the list. Save your changes, then click Cancel to return to the Detail screen.
+Pick a tag from the data lookup list. An authority file of these terms exists to support efficient filtering and avoid synonyms. Click the magnifying glass to the right of the Tag field to access the list. Note that removing a tag from one amendment does not remove it from all amendments. Save your changes, then click Cancel to return to the Detail screen.
 
 ![Record Tags](https://archives.utah.gov/community/axaem/files/schedules-individualitems-recordtags-list.jpg)
 
