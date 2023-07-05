@@ -1,8 +1,4 @@
-The currently-used Entities module is being rewritten to provide more robust support for the Encoded Archival Context (EAC-CPF) standard, found at [http://eac.staatsbibliothek-berlin.de/](http://eac.staatsbibliothek-berlin.de/). The old Entities Input process looks like this:
-
-![Entity Input](https://archives.utah.gov/community/axaem/files/entities-input-old.jpg)
-
-The new one looks like this:
+AXAEM supports the EAC-CPF standard when identifying agents or entities that create or act upon records. See https://eac.staatsbibliothek-berlin.de/ for details. 
 
 ![EAC Input](https://archives.utah.gov/community/axaem/files/entities-eac-identity.jpg)
 
