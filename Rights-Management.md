@@ -1,8 +1,8 @@
-See [PDF Document](https://archives.utah.gov/community/axaem/files/Rights-Management-Menu.pdf) for full description.
+See [PDF Document](https://axaemarchives.utah.gov/community/axaem/files/Rights-Management-Menu.pdf) for full description.
 
 The Rights Management Menu provides a facility to identify rights independent of where those rights may be applied. The concept follows the PREMIS metadata model, found at [http://www.loc.gov/standards/premis/v3/premis-3-0-final.pdf](http://www.loc.gov/standards/premis/v3/premis-3-0-final.pdf):
 
-![PREMIS diagram](https://archives.utah.gov/community/axaem/files/rights-premis-diagram.jpg)
+![PREMIS diagram](https://axaemarchives.utah.gov/community/axaem/files/rights-premis-diagram.jpg)
 
 According to PREMIS:
 
@@ -12,5 +12,5 @@ Notice in the diagram that Rights Statements both act and are acted upon by obje
 
 From the Main Menu, click on Series & Searching, and then Rights Management Menu:
 
-![Rights Management](https://archives.utah.gov/community/axaem/files/rights-tab1.jpg)
+![Rights Management](https://axaemarchives.utah.gov/community/axaem/files/rights-tab1.jpg)
 
