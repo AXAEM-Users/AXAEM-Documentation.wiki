@@ -1,4 +1,4 @@
-See [PDF Document](https://archives.utah.gov/community/axaem/files/Library-of-Congress-Subject-Heading-Import-Notes.pdf) for full description.
+See [PDF Document](https://axaemarchives.utah.gov/community/axaem/files/Library-of-Congress-Subject-Heading-Import-Notes.pdf) for full description.
 
 This document gives a quick overview of importing the Library of Congress Subject Heading file into Axaem.
 
@@ -10,4 +10,4 @@ Getting Started
 
 First download the subject file from the Library of Congress web site at http://id.loc.gov/download/. Download the ‘LC Subject Headings (MADS/RDF only)’ file:
 
-![Library of Congress Subject Headings](https://archives.utah.gov/community/axaem/files/subjects-libraryofcongress.jpg)
+![Library of Congress Subject Headings](https://axaemarchives.utah.gov/community/axaem/files/subjects-libraryofcongress.jpg)
