@@ -1,6 +1,6 @@
 The data ingest process on the Electronic Records (AIP) and Submission Packages (SIP) menus are different. This is what the menu looks like from the AIP point of view:
 
-![Data Ingest](https://archives.utah.gov/community/axaem/files/ingest-aip-dataingest-tab.jpg)
+![Data Ingest](https://axaemarchives.utah.gov/community/axaem/files/ingest-aip-dataingest-tab.jpg)
 
 Records are ingested into SIP when they first arrive, documenting the original data structure. The physical files may or may not be chosen to stay on the AXAEM server as a copy to be managed. The AIP files are ingested later into the AIP menu, after Processing has organized them into useable information.
  
@@ -8,25 +8,25 @@ There are two options for ingesting files: desktop-based and server based. Deskt
 
 Click on the Desktop File and Folder Ingest option:
 
-![Data Ingest](https://archives.utah.gov/community/axaem/files/ingest-aip-desktop-link.jpg)
+![Data Ingest](https://axaemarchives.utah.gov/community/axaem/files/ingest-aip-desktop-link.jpg)
 
 You can choose whether the ingest is for a single file or multiple files. Then indicate where the files are located from the desktop’s point of view.
 
-![Data Ingest Source](https://archives.utah.gov/community/axaem/files/ingest-aip-identifysource.jpg)
+![Data Ingest Source](https://axaemarchives.utah.gov/community/axaem/files/ingest-aip-identifysource.jpg)
 
 The Pre-select checkbox is for convenience in choosing all associated files, however you can change your mind about what is selected during the next step:
 
 Click OK to continue.
 
-![Data Ingest Select](https://archives.utah.gov/community/axaem/files/ingest-aip-selectfiles.jpg)
+![Data Ingest Select](https://axaemarchives.utah.gov/community/axaem/files/ingest-aip-selectfiles.jpg)
 
 To unselect an item or a folder, uncheck the X on the left by double-clicking the row, or single-clicking and then clicking the Exclude button which will appear:
 
-![Data Ingest Select](https://archives.utah.gov/community/axaem/files/ingest-aip-selectfiles2.jpg)
+![Data Ingest Select](https://axaemarchives.utah.gov/community/axaem/files/ingest-aip-selectfiles2.jpg)
 
 Click OK to continue.
 
-![Data Ingest Extract Metadata](https://archives.utah.gov/community/axaem/files/ingest-aip-metadata.jpg)
+![Data Ingest Extract Metadata](https://axaemarchives.utah.gov/community/axaem/files/ingest-aip-metadata.jpg)
 
 On this screen, select the series the ingest should be tied to, and identify any transfer records or associated digitization orders that produced the records. 
 
@@ -58,67 +58,67 @@ The MediaInfo (see https://en.wikipedia.org/wiki/MediaInfo), FFMpeg (see https:/
 If metadata is available as exported from CONTENTdm for the records, that metadata file can also be uploaded.
 As the ingest process is running, it will show you what step you are on:
 
-![Data Ingest Upload](https://archives.utah.gov/community/axaem/files/ingest-aip-upload.jpg)
+![Data Ingest Upload](https://axaemarchives.utah.gov/community/axaem/files/ingest-aip-upload.jpg)
 
 After the ingest, a PDF report will be generated giving you a list of all files imported and what was done with them. If anything failed the virus check, it will be noted in red. The same goes for any BagIt bag that failed validation. 
 
-![Data Ingest Upload](https://archives.utah.gov/community/axaem/files/ingest-aip-ingestreport.jpg)
+![Data Ingest Upload](https://axaemarchives.utah.gov/community/axaem/files/ingest-aip-ingestreport.jpg)
 
 Note that the ingest screen as seen from the AIP menu is different from that of the SIP:
 
-![AIP Metadata Extraction](https://archives.utah.gov/community/axaem/files/ingest-aip-metadata2.jpg)
+![AIP Metadata Extraction](https://axaemarchives.utah.gov/community/axaem/files/ingest-aip-metadata2.jpg)
 
 In this case, the system recognized the existence of a .zip file and asked about what should happen to that .zip file:
 
-![AIP Metadata Extraction](https://archives.utah.gov/community/axaem/files/ingest-aip-metadata3.jpg)
+![AIP Metadata Extraction](https://axaemarchives.utah.gov/community/axaem/files/ingest-aip-metadata3.jpg)
 
 It also asks about the creation of access copies, and whether this ingest is serving as a different copy type:
 
-![AIP Metadata Extraction](https://archives.utah.gov/community/axaem/files/ingest-aip-metadata4.jpg)
+![AIP Metadata Extraction](https://axaemarchives.utah.gov/community/axaem/files/ingest-aip-metadata4.jpg)
 
 If an access copy (DIP) is to be generated, and it requires a migration to another format type, then the Create Duplicate Access Copy checkbox should be checked as well as the Apply Standard Migration checkbox. [Bug report: the system should be able to run a migration of an AIP ingest based upon format migration rules without it creating an access copy. The feature should be adjusted to support that.] [Bug report: The Create Thumbnail Image checkbox does not appear to do anything, although it can be created manually at the file level if needed. Maybe certain options need to be set before it will run? There is code that creates the thumbnail that references this checkbox.]
 
 Click Cancel to return to the Data Ingest menu. Select Server File and Folder Ingest:
 
-![AIP Server Ingest](https://archives.utah.gov/community/axaem/files/ingest-aip-serverfile-link.jpg)
+![AIP Server Ingest](https://axaemarchives.utah.gov/community/axaem/files/ingest-aip-serverfile-link.jpg)
 
 If files are to be uploaded to the AXAEM server prior to the ingest process being run, then they should be uploaded to the /mnt/archstg1/upload folder, and ingested from there.
 
-![AIP Server Identify](https://archives.utah.gov/community/axaem/files/ingest-aip-server-identify.jpg)
+![AIP Server Identify](https://axaemarchives.utah.gov/community/axaem/files/ingest-aip-server-identify.jpg)
 
 Click OK to continue:
 
-![AIP Server Select](https://archives.utah.gov/community/axaem/files/ingest-aip-select.jpg)
+![AIP Server Select](https://axaemarchives.utah.gov/community/axaem/files/ingest-aip-select.jpg)
 
 Again, click OK, and continue on through the ingest screens as normal. Click Continue after the PDF report comes up to exit back to the menu. Note that ingesting files on the server side does not delete them from the Upload folder. That should be done manually after verification of a successful ingest.
  
 From the Data Ingest menu, select the View/Process Batches option:
 
-![AIP Batches](https://archives.utah.gov/community/axaem/files/ingest-aip-batches-link.jpg)
+![AIP Batches](https://axaemarchives.utah.gov/community/axaem/files/ingest-aip-batches-link.jpg)
 
-![AIP Batches Table](https://archives.utah.gov/community/axaem/files/ingest-aip-batches-table.jpg)
+![AIP Batches Table](https://axaemarchives.utah.gov/community/axaem/files/ingest-aip-batches-table.jpg)
 
 This list identifies everything that has been ingested, and by whom, including the number of files uploaded and the metadata extraction tools used. Select a row to access more detail.
 
-![AIP Batches Table](https://archives.utah.gov/community/axaem/files/ingest-aip-batches-table2.jpg)
+![AIP Batches Table](https://axaemarchives.utah.gov/community/axaem/files/ingest-aip-batches-table2.jpg)
 
 If you choose the Delete Batch option, all of the electronic records ingested as part of the batch will be deleted and the metadata records removed. The View Batch Detail option provides a summary of the choices made during ingest, as well as the resulting server location:
 
-![AIP Batch Detail](https://archives.utah.gov/community/axaem/files/ingest-aip-batches-detail.jpg)
+![AIP Batch Detail](https://axaemarchives.utah.gov/community/axaem/files/ingest-aip-batches-detail.jpg)
 
 Click on the Files button to see the associated file information, and where their metadata is now located in the database:
 
-![AIP Batch Files](https://archives.utah.gov/community/axaem/files/ingest-aip-batches-files.jpg)
+![AIP Batch Files](https://axaemarchives.utah.gov/community/axaem/files/ingest-aip-batches-files.jpg)
 
 Cancel until you return to the Ingest Batches screen. You can view the above list of files by clicking on the Contained Files button on the Ingest Batches screen. If you choose to, you may run FITS or JHOVE2 on the batches after they have been ingested by selecting the buttons available on that screen as well. It might take a few minutes with a message of “Accessing Server” to get the tool to run, depending on how many files are attached to the batch.
 
 Click Cancel to return to the Data Ingest menu. Select the Upload Metadata and Import from XML option:
 
-![AIP Upload Metadata](https://archives.utah.gov/community/axaem/files/ingest-aip-uploadmetadata-link.jpg)
+![AIP Upload Metadata](https://axaemarchives.utah.gov/community/axaem/files/ingest-aip-uploadmetadata-link.jpg)
 
 This feature was designed to create electronic record metadata without actually associating it with a physical file that has been ingested. Or rather, a physical file could be attached later as a representation of the electronic record.
 
-![AIP Upload Metadata](https://archives.utah.gov/community/axaem/files/ingest-aip-uploadmetadata.jpg)
+![AIP Upload Metadata](https://axaemarchives.utah.gov/community/axaem/files/ingest-aip-uploadmetadata.jpg)
 
 The export-metadata.xml file looks like this:
 `<pre>
@@ -228,11 +228,11 @@ The export-metadata.xml file looks like this:
 
 The metadata file did upload, however, but only for the first instance of metadata contained in the XML file:
 
-![AIP Upload Metadata](https://archives.utah.gov/community/axaem/files/ingest-aip-uploadmetadata-report.jpg)
+![AIP Upload Metadata](https://axaemarchives.utah.gov/community/axaem/files/ingest-aip-uploadmetadata-report.jpg)
 
 And metadata fields were populated:
 
-![AIP Upload Metadata](https://archives.utah.gov/community/axaem/files/ingest-aip-uploadmetadata-metadata.jpg)
+![AIP Upload Metadata](https://axaemarchives.utah.gov/community/axaem/files/ingest-aip-uploadmetadata-metadata.jpg)
 
 [Bug report: drilling down through Representations and Files, there is file metadata but instead of linking to File record 101942, it went to 101940 instead, which is unrelated:]
 
@@ -240,61 +240,61 @@ It appears that the metadata file upload process still needs a fair amount of de
 
 Click Cancel to return to the Data Ingest menu. Then click Create BagIt Bag on Desktop:
 
-![AIP Create Bag](https://archives.utah.gov/community/axaem/files/ingest-aip-bagit-link.jpg)
+![AIP Create Bag](https://axaemarchives.utah.gov/community/axaem/files/ingest-aip-bagit-link.jpg)
 
 BagIt is a utility created by the Library of Congress (see https://github.com/LibraryOfCongress). The utility must be installed on the user’s desktop for the link on the AXAEM menu to run. It requires a version of the BagIt-Java library that is compatible with use of the command line, such as version 4. Newer versions of BagIt or graphical-based versions such as Bagger are not directly supported through this interface. The reason this interface was created was because when the BagIt specification was first released, it was only a command-line interface, making it harder for users to interact with. Now that graphical tools are available, the BagIt options on this menu are likely obsolete, although the instructions to run the tool (sent to the desktop from AXAEM) could be updated to support newer command-line interfaces, such as the Python option.
 
 To run the utility, click on the Create BagIt Bag on Desktop option.
 
-![AIP Create Bag](https://archives.utah.gov/community/axaem/files/ingest-aip-bagit.jpg)
+![AIP Create Bag](https://axaemarchives.utah.gov/community/axaem/files/ingest-aip-bagit.jpg)
 
 Specify where on the desktop the BagIt bag.bat file is located, then find the folders you want to bag, then identify where the new bag will be placed, and the name of the bag (ending with _Bag). Click OK to run the process.
 
 When it has completed, the results will show on screen:
 
-![AIP Create Bag](https://archives.utah.gov/community/axaem/files/ingest-aip-bagit2.jpg)
+![AIP Create Bag](https://axaemarchives.utah.gov/community/axaem/files/ingest-aip-bagit2.jpg)
 
 Click Cancel to return to the Data Ingest menu. Then click Verify BagIt Bag on Desktop:
 
-![AIP Verify Bag](https://archives.utah.gov/community/axaem/files/ingest-aip-verify-link.jpg)
+![AIP Verify Bag](https://axaemarchives.utah.gov/community/axaem/files/ingest-aip-verify-link.jpg)
 
 This process is similar to creating a bag, except it validates an existing bag.
 
-![AIP Verify Bag](https://archives.utah.gov/community/axaem/files/ingest-aip-verify.jpg)
+![AIP Verify Bag](https://axaemarchives.utah.gov/community/axaem/files/ingest-aip-verify.jpg)
 
-![AIP Verify Bag](https://archives.utah.gov/community/axaem/files/ingest-aip-verify2.jpg)
+![AIP Verify Bag](https://axaemarchives.utah.gov/community/axaem/files/ingest-aip-verify2.jpg)
 
 If a BagIt bag fails validation, this message will appear:
 
-![AIP Verify Bag](https://archives.utah.gov/community/axaem/files/ingest-aip-verify3.jpg)
+![AIP Verify Bag](https://axaemarchives.utah.gov/community/axaem/files/ingest-aip-verify3.jpg)
 
 Click Cancel to return to the Data Ingest menu.
 
 Click on the Checksum Validation option:
 
-![AIP Checksum Validation](https://archives.utah.gov/community/axaem/files/ingest-aip-checksumaudit-link.jpg)
+![AIP Checksum Validation](https://axaemarchives.utah.gov/community/axaem/files/ingest-aip-checksumaudit-link.jpg)
 
 This process keeps track of the last time a full validation was run on ingested files. It follows a parameter setting (currently 90 days) that identifies files that have not had their checksum checked since before that time unit, and then runs the checksum for the files. At the end of the checksum process, a report is generated that lets the user know which files, if any, have failed their checksum audit. If a file does fail, then another copy of the file should be found and a checksum run on it to see if it is clean or corrupted. Compare checksum values as originally recorded in the database during the ingest process. If a clean copy is available, that file should replace the old one on the server, and any other copy that might also be corrupted. To find a clean copy, you may have to investigate the original SIP, or additional copies of the AIP. Note that server backup copies have likely just backed up the corrupted version of the file, so they are less likely to be helpful when trying to maintain fixity.
 
-![AIP Checksum Validation](https://archives.utah.gov/community/axaem/files/ingest-aip-checksumaudit-query.jpg)
+![AIP Checksum Validation](https://axaemarchives.utah.gov/community/axaem/files/ingest-aip-checksumaudit-query.jpg)
 
-![AIP Checksum Validation](https://archives.utah.gov/community/axaem/files/ingest-aip-checksumaudit-query2.jpg)
+![AIP Checksum Validation](https://axaemarchives.utah.gov/community/axaem/files/ingest-aip-checksumaudit-query2.jpg)
 
-![AIP Checksum Validation](https://archives.utah.gov/community/axaem/files/ingest-aip-checksumaudit-report.jpg)
+![AIP Checksum Validation](https://axaemarchives.utah.gov/community/axaem/files/ingest-aip-checksumaudit-report.jpg)
 
 Click the Continue button to exit back to the menu.
 
 Click the Reset Publish Flags on Electronic Objects.
 
-![AIP Publish Flags](https://archives.utah.gov/community/axaem/files/ingest-aip-resetflags-link.jpg)
+![AIP Publish Flags](https://axaemarchives.utah.gov/community/axaem/files/ingest-aip-resetflags-link.jpg)
 
 This option is used when a series is ready to be published online and the access copies made available to web searchers. It will batch update a set of records so that the Publish flag is set. If Publish is not set, then the Solr search engine will not index the metadata or make the file available for downloading.
 
-![AIP Publish Flags](https://archives.utah.gov/community/axaem/files/ingest-aip-resetflags.jpg)
+![AIP Publish Flags](https://axaemarchives.utah.gov/community/axaem/files/ingest-aip-resetflags.jpg)
 
 When run, a report will pop up explaining the action just taken:
 
-![AIP Publish Flags](https://archives.utah.gov/community/axaem/files/ingest-aip-resetflags-report.jpg)
+![AIP Publish Flags](https://axaemarchives.utah.gov/community/axaem/files/ingest-aip-resetflags-report.jpg)
 
 Click Continue to return to the Menu.
 
