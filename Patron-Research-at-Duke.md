@@ -6,7 +6,7 @@ This guide details the specific Duke University Medical Center Archives workflow
 
 The Patron Research dashboard provides several options for documenting and tracking patron reference interactions and research visits. While several options can be quite helpful for trouble-shooting and checking information on Axaem, the vast majority of all documentation and usage of the module occurs under the “Patrons” section. This guide will focus on workflows and activities under this section even though there might be other pathways. The one exception is “Incoming Web Requests”. This section will occasionally be used when requests come in through the website rather than email or phone.
 
-![Duke Patron Menu](https://archives.utah.gov/community/axaem/files/duke-patron-menu-sm.jpg)
+![Duke Patron Menu](https://axaemarchives.utah.gov/community/axaem/files/duke-patron-menu-sm.jpg)
 
 ## Research Services Workflows
 
