@@ -6,5 +6,5 @@ The Patron Registration menu provides an interface unique to the needs of the Re
 * Every time a patron comes into the Research Center, it is logged as a visit. If a patron had access to specific boxes while visiting, that access is logged, which assists in maintaining security of the collection.
 * A patron may make an appointment to come visit in the future. Each appointment is logged and appears on the dashboard so that staff members can anticipate the patron’s visit and order records prior if needed.
 
-![Patron Registration Menu](https://archives.utah.gov/community/axaem/files/patron-menu.jpg)
+![Patron Registration Menu](https://axaemarchives.utah.gov/community/axaem/files/patron-menu.jpg)
 
