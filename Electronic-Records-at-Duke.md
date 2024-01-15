@@ -1,4 +1,4 @@
-![Duke Icon](https://archives.utah.gov/community/axaem/files/duke-icon.jpg)
+![Duke Icon](https://axaemarchives.utah.gov/community/axaem/files/duke-icon.jpg)
 
 <p><strong>Duke University Medical Center Archives</strong></p>
 <p><strong>AXAEM Electronic Records Module User&rsquo;s  Manual</strong><br />
